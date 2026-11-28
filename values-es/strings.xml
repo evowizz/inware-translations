@@ -141,6 +141,7 @@
     <string name="system_bootloader_version_headline">Versión del bootloader</string>
     <string name="system_boot_count_headline">Número de arranques</string>
     <string name="system_up_time_headline">Tiempo encendido</string>
+    <string name="system_boot_count_headline">Boot count</string>
     <string name="system_usb_debugging_headline">Depuración USB</string>
     <string name="system_selinux_headline">Estado de SELinux</string>
     <string name="system_selinux_enforcing">Enforcing</string>
