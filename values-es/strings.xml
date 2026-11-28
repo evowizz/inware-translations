@@ -321,9 +321,9 @@
     <string name="connectivity_metered">Medida</string>
     <string name="connectivity_unmetered">No medida</string>
     <string name="connectivity_captive_portal_headline">Inicio de sesión en red</string>
-    <string name="connectivity_captive_portal_sign_in_required">Incio de sesión requerido</string>
+    <string name="connectivity_captive_portal_sign_in_required">Inicio de sesión requerido</string>
     <string name="connectivity_captive_portal_not_required">No obligatorio</string>
-    <string name="connectivity_restricted_network_headline">Red restringida/string>
+    <string name="connectivity_restricted_network_headline">Red restringida</string>
     <string name="connectivity_wifi_category">Wi‑Fi</string>
     <string name="connectivity_ssid_headline">SSID</string>
     <string name="connectivity_ssid_hidden_value">SSID oculto</string>
@@ -446,7 +446,7 @@
     <string name="search_action">Buscar</string>
     <string name="search_prompt">Buscar en Inware</string>
     <string name="search_empty_hint">Buscar por nombre o categoría</string>
-    <string name="search_no_results">Sin resulados</string>
+    <string name="search_no_results">Sin resultados</string>
     <string name="search_shortcut">Buscar</string>
     <string name="search_result_breadcrumb"><xliff:g id="page" example="System">%1$s</xliff:g> &gt; <xliff:g id="category" example="Android">%2$s</xliff:g></string>
 
