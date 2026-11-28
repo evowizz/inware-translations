@@ -75,11 +75,21 @@
     <!-- Dashboard tiles -->
     <string name="dashboard_a11y_next_page">Next page</string>
     <string name="dashboard_a11y_previous_page">Previous page</string>
+    <string name="connectivity_network_tile_a11y_download">Download speed</string>
+    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
+    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <plurals name="hardware_cpu_cores_tile_a11y_summary">
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+    </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Model urządzenia</string>
     <string name="hardware_cpu_tile_title">CPU Usage</string>
     <string name="memory_ram_tile_title">Zużycie pamięci</string>
     <string name="memory_storage_tile_title">Pamięć wewnętrzna</string>
+    <string name="connectivity_network_tile_title">Network</string>
+    <string name="battery_temperature_tile_title">Temperature</string>
+    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
 
     <!-- Dashboard editing -->
     <string name="dashboard_edit_a11y_add_tile">Add to dashboard</string>
@@ -94,6 +104,8 @@
     <string name="dashboard_edit_a11y_undo">Undo</string>
     <string name="dashboard_edit_remove">Remove</string>
     <string name="dashboard_edit_reset_tiles">Reset tiles</string>
+    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
+    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
     <string name="dashboard_edit_title">Edit dashboard</string>
 
     <!-- Explore Hub page -->
@@ -283,6 +295,8 @@
 
     <!-- Sensors page -->
     <string name="sensor_a11y_view_details">View details</string>
+    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
     <string name="sensor_accelerometer_headline">Accelerometer</string>
     <string name="sensor_gyroscope_headline">Gyroscope</string>
     <string name="sensor_magnetic_field_headline">Magnetic field</string>
@@ -294,6 +308,7 @@
     <string name="sensor_gravity_headline">Gravity</string>
     <string name="sensor_linear_acceleration_headline">Linear acceleration</string>
     <string name="sensor_step_counter_headline">Step counter</string>
+    <string name="sensor_hinge_angle_headline">Hinge angle</string>
     <string name="sensor_readings_headline">Readings</string>
     <string name="sensor_vendor_headline">Vendor</string>
     <string name="sensor_type_headline">Type</string>

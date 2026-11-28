@@ -75,11 +75,21 @@
     <!-- Dashboard tiles -->
     <string name="dashboard_a11y_next_page">Következő oldal</string>
     <string name="dashboard_a11y_previous_page">Előző oldal</string>
+    <string name="connectivity_network_tile_a11y_download">Download speed</string>
+    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
+    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <plurals name="hardware_cpu_cores_tile_a11y_summary">
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+    </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Eszközmodell</string>
     <string name="hardware_cpu_tile_title">CPU-használat</string>
     <string name="memory_ram_tile_title">Memóriahasználat</string>
     <string name="memory_storage_tile_title">Belső tárhely</string>
+    <string name="connectivity_network_tile_title">Network</string>
+    <string name="battery_temperature_tile_title">Temperature</string>
+    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
 
     <!-- Dashboard editing -->
     <string name="dashboard_edit_a11y_add_tile">Hozzáadás az irányítópulthoz</string>
@@ -94,6 +104,8 @@
     <string name="dashboard_edit_a11y_undo">Visszavonás</string>
     <string name="dashboard_edit_remove">Eltávolítás</string>
     <string name="dashboard_edit_reset_tiles">Csempék visszaállítása</string>
+    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
+    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
     <string name="dashboard_edit_title">Irányítópult szerkesztése</string>
 
     <!-- Explore Hub page -->
@@ -154,6 +166,7 @@
     <string name="system_page_size_headline">Oldalméret</string>
     <string name="system_emulator_headline">Emulátor</string>
 
+    <!-- Device page -->
     <string name="device_brand_headline">Márka</string>
     <string name="device_manufacturer_headline">Gyártó</string>
     <string name="device_model_headline">Modell</string>
@@ -205,6 +218,7 @@
     <string name="device_privacy_switch_software_and_hardware">Szoftveres és hardveres</string>
     <string name="device_npu_headline">Neurális feldolgozóegység (NPU)</string>
 
+    <!-- Hardware page -->
     <string name="hardware_cpu_category">CPU</string>
     <string name="hardware_cpu_hardware_headline">Hardver</string>
     <string name="hardware_supported_abis_headline">Támogatott ABI-k</string>
@@ -225,6 +239,7 @@
     <string name="hardware_gpu_gl_version_headline">OpenGL ES verzió</string>
     <string name="hardware_gpu_vulkan_version_headline">Vulkan verzió</string>
 
+    <!-- Memory page -->
     <string name="memory_ram_category">Eszközmemória (RAM)</string>
     <string name="memory_ram_hardware_headline">Hardver</string>
     <string name="memory_ram_total_headline">Teljes</string>
@@ -240,6 +255,7 @@
     <string name="memory_storage_used_headline">Használt</string>
     <string name="memory_storage_usage_headline">Használat</string>
 
+    <!-- Camera page -->
     <string name="camera_a11y_view_features">Jellemzők megtekintése</string>
     <string name="camera_accuracy_note">Egyes eszközök pontatlan kameraspecifikációkat jelenthetnek. [Tudj meg többet](<xliff:g id="link" example="https://example.com">%s</xliff:g>)</string>
     <string name="camera_lens_front">Elülső kamera</string>
@@ -277,7 +293,10 @@
     <string name="camera_raw_capture_headline">RAW rögzítés</string>
     <string name="camera_features_headline">Jellemzők</string>
 
+    <!-- Sensors page -->
     <string name="sensor_a11y_view_details">Részletek megtekintése</string>
+    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
     <string name="sensor_accelerometer_headline">Gyorsulásmérő</string>
     <string name="sensor_gyroscope_headline">Giroszkóp</string>
     <string name="sensor_magnetic_field_headline">Mágneses mező</string>
@@ -289,6 +308,7 @@
     <string name="sensor_gravity_headline">Gravitáció</string>
     <string name="sensor_linear_acceleration_headline">Lineáris gyorsulás</string>
     <string name="sensor_step_counter_headline">Lépésszámláló</string>
+    <string name="sensor_hinge_angle_headline">Hinge angle</string>
     <string name="sensor_readings_headline">Értékek</string>
     <string name="sensor_vendor_headline">Gyártó</string>
     <string name="sensor_type_headline">Típus</string>
@@ -298,6 +318,7 @@
     <string name="sensor_power_value">%s mA</string>
     <string name="sensor_version_headline">Verzió</string>
 
+    <!-- Connectivity page -->
     <string name="connectivity_a11y_view_paired_devices">Párosított eszközök megtekintése</string>
     <string name="connectivity_network_category">Hálózat</string>
     <string name="connectivity_type_headline">Hálózat típusa</string>
@@ -370,6 +391,7 @@
     <string name="connectivity_ble_channel_sounding_headline">Bluetooth csatornaszondázás</string>
     <string name="connectivity_uwb_headline">Ultraszélessáv (UWB)</string>
 
+    <!-- Battery page -->
     <string name="battery_condition_category">Állapot</string>
     <string name="battery_charge_category">Töltés</string>
     <string name="battery_thermal_category">Hőmérséklet</string>
@@ -419,6 +441,7 @@
     <string name="battery_source_usb">USB</string>
     <string name="battery_source_wireless">Vezeték nélküli</string>
 
+    <!-- Media DRM page -->
     <string name="media_drm_algorithms_headline">Algoritmusok</string>
     <string name="media_drm_device_unique_id_headline">Eszköz egyedi azonosítója</string>
     <string name="media_drm_system_id_headline">Rendszerazonosító</string>
@@ -430,6 +453,7 @@
     <string name="media_drm_hdcp_none">Nincs</string>
     <string name="media_drm_hdcp_no_digital_output">Nincs digitális kimenet</string>
 
+    <!-- Search -->
     <string name="search_a11y_clear">Keresés törlése</string>
     <string name="search_a11y_field">Keresés</string>
     <string name="search_a11y_results_available">Találatok alább</string>
@@ -440,6 +464,7 @@
     <string name="search_shortcut">Keresés</string>
     <string name="search_result_breadcrumb"><xliff:g id="page" example="System">%1$s</xliff:g> &gt; <xliff:g id="category" example="Android">%2$s</xliff:g></string>
 
+    <!-- Settings Hub page -->
     <string name="settings_general_entry_headline">Általános</string>
     <string name="settings_general_entry_description">Biztonság, vágólap és mértékegységek</string>
     <string name="settings_appearance_entry_headline">Megjelenés</string>
@@ -450,6 +475,7 @@
     <string name="settings_shizuku_entry_description">Állapot és hozzáférés</string>
     <string name="settings_about_entry_headline">Az alkalmazásról</string>
 
+    <!-- General Settings -->
     <string name="settings_general_security_category">Biztonság</string>
     <string name="settings_general_block_screen_capture_headline">Képernyőfelvétel letiltása</string>
     <string name="settings_general_block_screen_capture_description">A képernyőn megjelenő tartalom rögzítésének megakadályozása</string>
@@ -468,6 +494,7 @@
     <string name="settings_general_temperature_fahrenheit">Fahrenheit</string>
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
+    <!-- Appearance Settings -->
     <string name="settings_appearance_dark_mode_headline">Sötét mód</string>
     <string name="settings_appearance_dark_mode_off">Ki</string>
     <string name="settings_appearance_dark_mode_on">Be</string>
@@ -479,6 +506,7 @@
     <string name="settings_appearance_system_fonts_headline">Rendszerbetűtípusok használata</string>
     <string name="settings_appearance_system_fonts_description">Az eszköz által biztosított betűtípusok használata</string>
 
+    <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Adatmegosztás</string>
     <string name="settings_data_privacy_usage_analytics_headline">Használati elemzések</string>
     <string name="settings_data_privacy_usage_analytics_description">Az Inware funkcióinak és teljesítményének fejlesztéséhez használjuk</string>
@@ -488,6 +516,7 @@
     <string name="settings_data_privacy_reset_app_identity_failed">Nem sikerült visszaállítani az alkalmazásazonosítót. Próbálja újra.</string>
     <string name="settings_data_privacy_consent_save_failed">Nem sikerült menteni a választását. Próbálja újra.</string>
 
+    <!-- Shizuku Settings -->
     <string name="settings_shizuku_switch_title">Shizuku használata</string>
     <string name="settings_shizuku_status_category">Állapot</string>
     <string name="settings_shizuku_service_headline">Szolgáltatás</string>
@@ -504,6 +533,7 @@
     <string name="settings_shizuku_running_as_uid">UID <xliff:g id="uid" example="2000">%1$d</xliff:g></string>
     <string name="settings_shizuku_open_app"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> megnyitása</string>
 
+    <!-- Live stats Settings -->
     <string name="live_stats_a11y_add">Statisztika hozzáadása</string>
     <string name="live_stats_a11y_remove"><xliff:g id="stat" example="CPU usage">%1$s</xliff:g> eltávolítása</string>
     <string name="live_stats_title">Élő statisztikák</string>
@@ -518,6 +548,7 @@
     <string name="live_stats_restricted_body">Az élő statisztikák nem futhatnak, amíg az Inware akkumulátorhasználata Korlátozott értékre van állítva</string>
     <string name="live_stats_restricted_action">Akkumulátorbeállítások megnyitása</string>
     <string name="live_stats_channel_description">Az élő statisztikákban kiválasztott értékeket jeleníti meg</string>
+    <!-- Short labels drawn under each value in the notification. Keep them as short as possible. -->
     <string name="live_stats_label_battery_level">Akku</string>
     <string name="live_stats_label_battery_temperature">Hőfok</string>
     <string name="live_stats_label_battery_voltage">Fesz.</string>
@@ -534,6 +565,7 @@
     <string name="live_stats_unit_watts">W</string>
     <string name="live_stats_notification_item"><xliff:g id="label" example="Battery">%1$s</xliff:g> <xliff:g id="value" example="85%">%2$s</xliff:g></string>
 
+    <!-- About Settings -->
     <string name="settings_about_privacy_policy_headline">Adatvédelmi irányelvek</string>
     <string name="settings_about_licenses_headline">Licencek</string>
     <string name="settings_about_button_channel">Csatorna</string>
@@ -550,6 +582,11 @@
     <string name="settings_developer_options_warning_message">A fejlesztői beállítások olyan speciális opciókat tartalmaznak, amelyek befolyásolhatják az alkalmazás stabilitását és teljesítményét.\n\nCsak akkor engedélyezze, ha tisztában van a lehetséges kockázatokkal.</string>
     <string name="settings_developer_options_warning_proceed">Folytatás</string>
 
+    <!--
+    Legacy strings without new equivalents.
+
+    These strings may still be used in the future. Translations are kept just in case.
+     -->
     <string name="legacy_new_version_available">Új verzió elérhető</string>
     <string name="legacy_new_version_dialog_message">Frissítsen a legújabb verzióra a jobb élmény érdekében</string>
     <string name="legacy_update">Frissítés</string>
