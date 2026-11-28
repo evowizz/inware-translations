@@ -1,18 +1,19 @@
 import html
 import os
+import re
 import subprocess
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ElementTree
 
-# Needs to be defined
+# Set by notify.yml
 telegram_token = os.getenv('TELEGRAM_TOKEN')
 telegram_chat_id = os.getenv('TELEGRAM_CHAT_ID')
 telegram_thread_id = os.getenv('TELEGRAM_THREAD_ID')
 github_event_before = os.getenv('GITHUB_EVENT_BEFORE', '')
 
-# Already defined
+# Set by GitHub Actions
 github_repository = os.getenv('GITHUB_REPOSITORY')
 github_sha = os.getenv('GITHUB_SHA')
 
@@ -21,34 +22,29 @@ MAX_TEXT_LENGTH = 100
 
 
 def git(*args):
-    return subprocess.run(['git', *args], capture_output=True, check=True, text=True).stdout.strip()
-
-
-def parse_strings(xml):
-    root = ElementTree.fromstring(xml)
-    return {element.get('name'): ''.join(element.itertext()) for element in root.iter('string')}
+    """Returns the output of a git command, or None when it fails."""
+    result = subprocess.run(['git', *args], capture_output=True)
+    return result.stdout if result.returncode == 0 else None
 
 
 def base_revision():
     # A force push replaces the previous head, and the checkout doesn't have it.
-    if github_event_before.strip('0'):
-        exists = subprocess.run(['git', 'cat-file', '-e', f'{github_event_before}^{{commit}}'], capture_output=True)
-        if exists.returncode == 0:
-            return github_event_before
-    return git('rev-parse', f'{github_sha}~1')
+    if github_event_before.strip('0') and git('cat-file', '-e', f'{github_event_before}^{{commit}}') is not None:
+        return github_event_before
+    return git('rev-parse', f'{github_sha}~1').decode().strip()
 
 
 def strings_at(revision):
-    result = subprocess.run(['git', 'show', f'{revision}:values/strings.xml'], capture_output=True)
-    return parse_strings(result.stdout) if result.returncode == 0 else {}
-
-
-def strings_to_translate(before, after):
-    return [(name, text) for name, text in after.items() if before.get(name) != text]
+    """Returns every string, plurals and other named resource of the English file as {name: text}."""
+    xml = git('show', f'{revision}:values/strings.xml')
+    if xml is None:
+        return {}
+    return {element.get('name'): ''.join(element.itertext()) for element in ElementTree.fromstring(xml) if element.get('name')}
 
 
 def display(text):
-    text = text.replace("\\'", "'").replace('\\"', '"')
+    # Undoes Android's escaping, like \' and \", and shows line breaks as spaces.
+    text = re.sub(r'\\(.)', r'\1', text.replace('\\n', ' '))
     return text if len(text) <= MAX_TEXT_LENGTH else text[:MAX_TEXT_LENGTH - 3] + '...'
 
 
@@ -69,7 +65,8 @@ def main():
     repository_url = f'https://github.com/{github_repository}'
     before = base_revision()
 
-    strings =strings_to_translate(strings_at(before), strings_at(github_sha))
+    before_strings = strings_at(before)
+    strings = [(name, text) for name, text in strings_at(github_sha).items() if before_strings.get(name) != text]
     if not strings:
         print('No new or changed strings, not notifying')
         return

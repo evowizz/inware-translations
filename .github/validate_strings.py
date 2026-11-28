@@ -1,7 +1,9 @@
+import html
 import os
 import re
 import sys
 import xml.etree.ElementTree as ElementTree
+from bisect import bisect_left
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -10,6 +12,7 @@ BASE_STRINGS = ROOT / 'values' / 'strings.xml'
 COMMENT_RE = re.compile(r'<!--.*?-->', re.DOTALL)
 NAME_RE = re.compile(r'\bname="(?P<name>[^"]+)"')
 QUANTITY_RE = re.compile(r'\bquantity="(?P<quantity>[^"]+)"')
+MARKUP_RE = re.compile(r'<[^>]*>')
 # No space flag, so a literal percent sign like "100 % de" is not read as "% d".
 PLACEHOLDER_RE = re.compile(r'%(?P<index>\d+\$)?[-#+0,(]*\d*(?:\.\d+)?(?P<conversion>[a-zA-Z])')
 QUANTITIES = ('zero', 'one', 'two', 'few', 'many', 'other')
@@ -23,32 +26,42 @@ def element_re(tag):
     )
 
 
-def tag_re(*tags):
-    return re.compile('|'.join(rf'<{tag}[\s/>]|</{tag}>' for tag in tags))
-
-
 STRING_RE = element_re('string')
 PLURALS_RE = element_re('plurals')
 ITEM_RE = element_re('item')
-TOP_LEVEL_TAG_RE = tag_re('string', 'plurals')
-ITEM_TAG_RE = tag_re('item')
+ELEMENT_TAG_RE = re.compile(r'<(?:string|plurals|item)[\s/>]|</(?:string|plurals|item)>')
 
 
-def line_at(content, offset):
-    return content.count('\n', 0, offset) + 1
+def blank(text):
+    # Keeps the length and the newlines, so offsets and line numbers stay the same.
+    return re.sub(r'[^\n]', ' ', text)
 
 
 def blank_out(match):
-    # Keeps the newlines so line numbers stay the same.
-    return '\n' * match.group().count('\n')
+    return blank(match.group())
+
+
+def blank_plurals_tags(match):
+    # Keeps the body, where a broken item may be left.
+    if match.group('text') is None:
+        return blank_out(match)
+    start, end = match.start('text') - match.start(), match.end('text') - match.start()
+    return blank(match.group()[:start]) + match.group('text') + blank(match.group()[end:])
+
+
+def line_finder(content):
+    """Returns a function that gives the line of an offset in content."""
+    newlines = [match.start() for match in re.finditer('\n', content)]
+    return lambda offset: bisect_left(newlines, offset) + 1
 
 
 def placeholders(text):
     """Returns the placeholders of a string, numbering bare ones so %s matches %1$s."""
     result = []
-    # Like Java, bare placeholders are numbered among themselves, and %n takes no argument.
+    # Like Java, bare placeholders are numbered among themselves, and %n takes no argument. Markup is left out, so
+    # an attribute like example="98%" is not read as a placeholder.
     bare_count = 0
-    for match in PLACEHOLDER_RE.finditer(text.replace('%%', '')):
+    for match in PLACEHOLDER_RE.finditer(MARKUP_RE.sub('', text).replace('%%', '')):
         conversion = match.group('conversion')
         if conversion == 'n':
             result.append('%n')
@@ -61,12 +74,6 @@ def placeholders(text):
     return sorted(result)
 
 
-def broken_tag_lines(content, tags, offset_content=None, offset=0):
-    """Returns the lines of tags that are left once the valid elements were removed."""
-    full_content = offset_content or content
-    return sorted({line_at(full_content, offset + tag.start()) for tag in tags.finditer(content)})
-
-
 def read_resources(path, errors):
     """Returns the strings as (line, name, text) and the plurals as (line, name, [(line, quantity, text)])."""
     try:
@@ -74,80 +81,72 @@ def read_resources(path, errors):
     except UnicodeDecodeError:
         errors.append((path, 1, 'The file must be saved as UTF-8'))
         return [], []
+    xml_error = None
     try:
         ElementTree.fromstring(content)
     except ElementTree.ParseError as parse_error:
         xml_error = (parse_error.position[0], f'Invalid XML: {parse_error}')
-    else:
-        xml_error = None
 
     uncommented = COMMENT_RE.sub(blank_out, content)
-    broken_lines = set()
+    line_at = line_finder(uncommented)
 
     strings = []
     for match in STRING_RE.finditer(uncommented):
         name = NAME_RE.search(match.group('attributes'))
         if name:
-            strings.append((line_at(uncommented, match.start()), name.group('name'), match.group('text') or ''))
+            strings.append((line_at(match.start()), name.group('name'), match.group('text') or ''))
         else:
-            errors.append((path, line_at(uncommented, match.start()), 'String without a name'))
+            errors.append((path, line_at(match.start()), 'String without a name'))
 
     plurals = []
     for match in PLURALS_RE.finditer(uncommented):
-        line = line_at(uncommented, match.start())
         name = NAME_RE.search(match.group('attributes'))
         if not name:
-            errors.append((path, line, 'Plurals without a name'))
+            errors.append((path, line_at(match.start()), 'Plurals without a name'))
             continue
-
-        body = match.group('text') or ''
         items = []
-        for item in ITEM_RE.finditer(body):
-            item_line = line_at(uncommented, match.start('text') + item.start())
-            quantity = QUANTITY_RE.search(item.group('attributes'))
-            items.append((item_line, quantity.group('quantity') if quantity else None, item.group('text') or ''))
-        broken_lines.update(broken_tag_lines(ITEM_RE.sub(blank_out, body), ITEM_TAG_RE, uncommented, match.start('text')))
-        plurals.append((line, name.group('name'), items))
+        if match.group('text'):
+            for item in ITEM_RE.finditer(uncommented, match.start('text'), match.end('text')):
+                quantity = QUANTITY_RE.search(item.group('attributes'))
+                items.append((line_at(item.start()), quantity.group('quantity') if quantity else None, item.group('text') or ''))
+        plurals.append((line_at(match.start()), name.group('name'), items))
 
     # Whatever tag is left after removing the valid elements belongs to a broken one.
-    leftover = PLURALS_RE.sub(blank_out, STRING_RE.sub(blank_out, uncommented))
-    broken_lines.update(broken_tag_lines(leftover, TOP_LEVEL_TAG_RE))
-    for line in sorted(broken_lines):
+    leftover = PLURALS_RE.sub(blank_plurals_tags, STRING_RE.sub(blank_out, ITEM_RE.sub(blank_out, uncommented)))
+    broken_lines = sorted({line_at(tag.start()) for tag in ELEMENT_TAG_RE.finditer(leftover)})
+    for line in broken_lines:
         errors.append((path, line, 'Broken tag, each string must be written as <string name="...">...</string>, '
                                    'and each plural as <item quantity="...">...</item> inside <plurals name="...">'))
     # A broken tag makes the parser fail further down, so only an error before it is a separate problem.
-    if xml_error and xml_error[0] < min(broken_lines, default=xml_error[0] + 1):
+    if xml_error and (not broken_lines or xml_error[0] < broken_lines[0]):
         errors.append((path, *xml_error))
     return strings, plurals
 
 
-def validate_strings(path, strings, base, errors):
+def known_entries(path, entries, base, kind, errors):
+    """Yields the entries that English has, and reports the duplicate and unknown ones."""
     seen = set()
-    for line, name, text in strings:
+    for entry in entries:
+        line, name, _ = entry
         if name in seen:
-            errors.append((path, line, f'Duplicate string "{name}"'))
+            errors.append((path, line, f'Duplicate {kind} "{name}"'))
             continue
         seen.add(name)
-
         if name not in base:
-            errors.append((path, line, f'Unknown string "{name}", it is not in values/strings.xml'))
-        elif placeholders(text) != placeholders(base[name]):
-            expected = ', '.join(placeholders(base[name])) or 'none'
+            errors.append((path, line, f'Unknown {kind} "{name}", it is not in values/strings.xml'))
+            continue
+        yield entry
+
+
+def validate_strings(path, strings, base, errors):
+    for line, name, text in known_entries(path, strings, base, 'string', errors):
+        if placeholders(text) != base[name]:
+            expected = ', '.join(base[name]) or 'none'
             errors.append((path, line, f'"{name}" must keep the same placeholders as English: {expected}'))
 
 
 def validate_plurals(path, plurals, base, errors):
-    seen = set()
-    for line, name, items in plurals:
-        if name in seen:
-            errors.append((path, line, f'Duplicate plurals "{name}"'))
-            continue
-        seen.add(name)
-
-        if name not in base:
-            errors.append((path, line, f'Unknown plurals "{name}", it is not in values/strings.xml'))
-            continue
-
+    for line, name, items in known_entries(path, plurals, base, 'plurals', errors):
         # Each language has its own quantities, so an item can only use placeholders that English uses somewhere.
         allowed = base[name]
         quantities = set()
@@ -181,14 +180,14 @@ def report(errors):
         with open(summary_path, 'a', encoding='utf-8') as summary:
             summary.write(f'### {errors_text}\n\n| File | Line | Error |\n| --- | --- | --- |\n')
             for path, line, text in errors:
-                cell = text.replace('|', '\\|').replace('<', '&lt;')
+                cell = html.escape(text, quote=False).replace('|', '\\|').replace('\n', ' ')
                 summary.write(f'| {path.relative_to(ROOT)} | {line} | {cell} |\n')
 
 
 def main():
     errors = []
     base_strings, base_plurals = read_resources(BASE_STRINGS, errors)
-    strings = {name: text for _, name, text in base_strings}
+    strings = {name: placeholders(text) for _, name, text in base_strings}
     plurals = {name: {placeholder for _, _, text in items for placeholder in placeholders(text)} for _, name, items in base_plurals}
     # English is checked against itself first, translations are only compared to a valid base.
     validate_strings(BASE_STRINGS, base_strings, strings, errors)
