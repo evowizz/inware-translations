@@ -399,34 +399,6 @@
     <string name="battery_voltage_display_value"><xliff:g id="voltage" example="4.384">%1$.3f</xliff:g> V</string>
     <string name="battery_power_display_value"><xliff:g id="power" example="18">%1$.2f</xliff:g> W</string>
     <string name="battery_power_not_charging">Nem tölt</string>
-    <string name="battery_charge_category">Töltés</string>
-    <string name="battery_thermal_category">Hőmérséklet</string>
-    <string name="battery_visualize">Megjelenítés</string>
-    <string name="battery_health_headline">Állapot</string>
-    <string name="battery_status_headline">Státusz</string>
-    <string name="battery_level_headline">Szint</string>
-    <string name="battery_source_headline">Forrás</string>
-    <string name="battery_current_headline">Áramerősség</string>
-    <string name="battery_power_headline">Teljesítmény</string>
-    <string name="battery_voltage_headline">Feszültség</string>
-    <string name="battery_temperature_headline">Hőmérséklet</string>
-    <string name="battery_thermal_throttling_headline">Hőmérséklet miatti korlátozás</string>
-    <string name="battery_thermal_throttling_none">Nincs</string>
-    <string name="battery_thermal_throttling_light">Enyhe</string>
-    <string name="battery_thermal_throttling_moderate">Mérsékelt</string>
-    <string name="battery_thermal_throttling_severe">Súlyos</string>
-    <string name="battery_thermal_throttling_critical">Kritikus</string>
-    <string name="battery_thermal_throttling_emergency">Vészhelyzeti</string>
-    <string name="battery_thermal_throttling_shutdown">Leállítás</string>
-    <string name="battery_technology_headline">Technológia</string>
-    <string name="battery_cycle_count_headline">Ciklusszám</string>
-    <string name="battery_capacity_headline">Kapacitás</string>
-    <string name="battery_health_with_capacity"><xliff:g id="health" example="Good">%1$s</xliff:g> (<xliff:g id="capacity" example="98%">%2$s</xliff:g>)</string>
-    <string name="battery_current_display_value"><xliff:g id="current" example="304">%1$d</xliff:g> mA</string>
-    <string name="battery_capacity_display_value"><xliff:g id="capacity" example="4890">%1$d</xliff:g> mAh</string>
-    <string name="battery_voltage_display_value"><xliff:g id="voltage" example="4.384">%1$.3f</xliff:g> V</string>
-    <string name="battery_power_display_value"><xliff:g id="power" example="18">%1$.2f</xliff:g> W</string>
-    <string name="battery_power_not_charging">Nem tölt</string>
     <string name="battery_status_not_charging">Nem tölt</string>
     <string name="battery_status_charging">Töltés</string>
     <string name="battery_status_discharging">Merülés</string>
@@ -512,8 +484,8 @@
     <string name="settings_data_privacy_usage_analytics_description">Az Inware funkcióinak és teljesítményének fejlesztéséhez használjuk</string>
     <string name="settings_data_privacy_crash_reports_headline">Összeomlási jelentések küldése</string>
     <string name="settings_data_privacy_crash_reports_description">Az összeomlások hatékonyabb azonosításához, kivizsgálásához és javításához használjuk</string>
-    Alkalmazásazonosító visszaállítása</string>
-    Nem sikerült visszaállítani az alkalmazásazonosítót. Próbálja újra.</string>
+    <string name="settings_data_privacy_reset_app_identity">Alkalmazásazonosító visszaállítása</string>
+    <string name="settings_data_privacy_reset_app_identity_failed">Nem sikerült visszaállítani az alkalmazásazonosítót. Próbálja újra.</string>
     <string name="settings_data_privacy_consent_save_failed">Nem sikerült menteni a választását. Próbálja újra.</string>
 
     <string name="settings_shizuku_switch_title">Shizuku használata</string>
