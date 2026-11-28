@@ -1,0 +1,23 @@
+name: Validate Translations
+
+on:
+  pull_request:
+    paths: ['values*/strings.xml', '.github/validate_strings.py', '.github/workflows/validate.yml']
+  push:
+    branches: [main]
+    paths: ['values*/strings.xml', '.github/validate_strings.py', '.github/workflows/validate.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Validate strings.xml files
+        run: python3 .github/validate_strings.py
