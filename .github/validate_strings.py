@@ -153,7 +153,8 @@ def validate_plurals(path, plurals, base, errors):
         quantities = set()
         for item_line, quantity, text in items:
             if quantity not in QUANTITIES:
-                errors.append((path, item_line, f'"{name}" has an item with an invalid quantity, it must be one of {", ".join(QUANTITIES)}'))
+                expected = ', '.join(QUANTITIES)
+                errors.append((path, item_line, f'"{name}" has an item with an invalid quantity, it must be one of {expected}'))
             elif quantity in quantities:
                 errors.append((path, item_line, f'"{name}" has the quantity "{quantity}" twice'))
             quantities.add(quantity)

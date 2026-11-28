@@ -55,7 +55,10 @@ def display(text):
 def message(strings, compare_url, repository_url):
     count = len(strings)
     lines = [f"<b>{count} {'string' if count == 1 else 'strings'} to translate</b>", '']
-    lines += [f'- <code>{html.escape(name, quote=False)}</code> {html.escape(display(text), quote=False)}' for name, text in strings[:MAX_LISTED]]
+    lines += [
+        f'- <code>{html.escape(name, quote=False)}</code> {html.escape(display(text), quote=False)}'
+        for name, text in strings[:MAX_LISTED]
+    ]
     if count > MAX_LISTED:
         lines.append(f'And {count - MAX_LISTED} more')
     lines += ['', f'<a href="{compare_url}">See the changes</a> | <a href="{repository_url}">How to translate</a>']
