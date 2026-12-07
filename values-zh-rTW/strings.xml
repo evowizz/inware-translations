@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" tools:ignore="MissingTranslation">
     <!-- Generic strings -->
-    <string name="generic_a11y_go_back">Go back</string>
-    <string name="generic_a11y_more_options">More options</string>
-    <string name="generic_a11y_drag_handle">Drag handle</string>
-    <string name="generic_a11y_expanded">Expanded</string>
-    <string name="generic_a11y_collapsed">Collapsed</string>
-    <string name="generic_a11y_close_menu">Close menu</string>
-    <string name="generic_a11y_show_actions">Show actions</string>
+    <string name="generic_a11y_go_back">返回</string>
+    <string name="generic_a11y_more_options">更多選項</string>
+    <string name="generic_a11y_drag_handle">拖曳控點</string>
+    <string name="generic_a11y_expanded">已展開</string>
+    <string name="generic_a11y_collapsed">已收合</string>
+    <string name="generic_a11y_close_menu">關閉選單</string>
+    <string name="generic_a11y_show_actions">顯示動作</string>
     <string name="generic_unknown">未知</string>
     <string name="generic_enabled">已啟用</string>
     <string name="generic_disabled">已停用</string>
     <string name="generic_supported">支援</string>
     <string name="generic_not_supported">不支援</string>
-    <string name="generic_detected">已檢測到</string>
-    <string name="generic_not_detected">未檢測到</string>
-    <string name="generic_yes">Yes</string>
-    <string name="generic_no">No</string>
+    <string name="generic_detected">已偵測到</string>
+    <string name="generic_not_detected">未偵測到</string>
+    <string name="generic_yes">是</string>
+    <string name="generic_no">否</string>
     <string name="generic_allow">允許</string>
     <string name="generic_deny">拒絕</string>
     <string name="generic_copied_to_clipboard">已複製到剪貼簿</string>
-    <string name="generic_copy">Copy</string>
-    <string name="generic_copy_value">Copy value</string>
-    <string name="generic_share">Share</string>
-    <string name="generic_more_details">More details</string>
+    <string name="generic_copy">複製</string>
+    <string name="generic_copy_value">複製數值</string>
+    <string name="generic_share">分享</string>
+    <string name="generic_more_details">更多詳細資訊</string>
     <!-- IEC size units (1024-based). SI sizes use ICU's MeasureFormat instead. -->
     <string name="generic_iec_bytes"><xliff:g id="size" example="36">%s</xliff:g> B</string>
     <string name="generic_iec_kilobytes"><xliff:g id="size" example="36">%s</xliff:g> KB</string>
@@ -31,19 +31,19 @@
     <string name="generic_iec_gigabytes"><xliff:g id="size" example="36">%s</xliff:g> GB</string>
     <string name="generic_iec_terabytes"><xliff:g id="size" example="36">%s</xliff:g> TB</string>
     <string name="generic_iec_petabytes"><xliff:g id="size" example="36">%s</xliff:g> PB</string>
-    <string name="generic_bytes_per_second"><xliff:g id="speed" example="36">%s</xliff:g> B/s</string>
+    <string name="generic_bytes_per_second"><xliff:g id="speed" example="36">%s</xliff:g> B/秒</string>
     <string name="generic_kb_per_second"><xliff:g example="36" id="speed">%s</xliff:g> KB/秒</string>
     <string name="generic_mb_per_second"><xliff:g example="36" id="speed">%s</xliff:g> MB/秒</string>
     <string name="generic_gb_per_second"><xliff:g example="36" id="speed">%s</xliff:g> GB/秒</string>
     <string name="generic_tb_per_second"><xliff:g example="36" id="speed">%s</xliff:g> TB/秒</string>
-    <string name="generic_pb_per_second"><xliff:g id="speed" example="36">%s</xliff:g> PB/s</string>
+    <string name="generic_pb_per_second"><xliff:g id="speed" example="36">%s</xliff:g> PB/秒</string>
 
     <!-- Telemetry consent -->
-    <string name="telemetry_consent_title">Data sharing</string>
-    <string name="telemetry_consent_first_use_body">Inware can share usage analytics and crash reports to help improve the app. Nothing is shared unless you choose to, and you can change this anytime in Settings.</string>
-    <string name="telemetry_consent_upgrade_body">Starting with version 7.1.0, Inware lets you control usage analytics and crash reporting separately. Nothing is shared unless you choose to, and you can change this anytime in Settings.</string>
-    <string name="telemetry_consent_first_use_policy_message">Read the [Privacy Policy](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) for details.</string>
-    <string name="telemetry_consent_upgrade_policy_message">The [Privacy Policy](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) has been updated to reflect these changes.</string>
+    <string name="telemetry_consent_title">資料分享</string>
+    <string name="telemetry_consent_first_use_body">Inware 可分享使用分析與當機報告，協助改進應用程式。除非您主動選擇，否則不會分享任何資料，您也可隨時在「設定」中變更。</string>
+    <string name="telemetry_consent_upgrade_body">從 7.1.0 版起，Inware 可讓您分別控制使用分析與當機報告。除非您主動選擇，否則不會分享任何資料，您也可隨時在「設定」中變更。</string>
+    <string name="telemetry_consent_first_use_policy_message">請參閱[隱私權政策](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>)以了解詳情。</string>
+    <string name="telemetry_consent_upgrade_policy_message">[隱私權政策](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>)已配合這些變更更新。</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
     <string name="telemetry_usage_analytics_headline">@string/settings_data_privacy_usage_analytics_headline</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
@@ -52,20 +52,20 @@
     <string name="telemetry_crash_reports_headline">@string/settings_data_privacy_crash_reports_headline</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
     <string name="telemetry_crash_reports_description">@string/settings_data_privacy_crash_reports_description</string>
-    <string name="telemetry_consent_customize">Customize</string>
-    <string name="telemetry_consent_customize_summary">Usage analytics and crash reports</string>
-    <string name="telemetry_consent_decline_all">Decline all</string>
-    <string name="telemetry_consent_allow_all">Allow all</string>
-    <string name="telemetry_consent_save_choices">Save choices</string>
+    <string name="telemetry_consent_customize">自訂</string>
+    <string name="telemetry_consent_customize_summary">使用分析與當機報告</string>
+    <string name="telemetry_consent_decline_all">全部拒絕</string>
+    <string name="telemetry_consent_allow_all">全部允許</string>
+    <string name="telemetry_consent_save_choices">儲存選擇</string>
 
     <!-- Permissions -->
     <string name="permission_required_heading">需要授權</string>
     <string name="permission_open_settings_label">在設定中啟用</string>
 
     <!-- Incomplete install -->
-    <string name="incomplete_install_title">Inware can\'t start</string>
-    <string name="incomplete_install_message">Some required files are missing. Reinstall Inware from Google Play to restore them.</string>
-    <string name="incomplete_install_action">Open Google Play</string>
+    <string name="incomplete_install_title">Inware 無法啟動</string>
+    <string name="incomplete_install_message">缺少部分必要檔案。請從 Google Play 重新安裝 Inware 以還原。</string>
+    <string name="incomplete_install_action">開啟 Google Play</string>
 
     <!-- Top level page titles -->
     <string name="dashboard_page">儀表板</string>
@@ -73,67 +73,66 @@
     <string name="settings_page">設定</string>
 
     <!-- Dashboard tiles -->
-    <string name="dashboard_a11y_next_page">Next page</string>
-    <string name="dashboard_a11y_previous_page">Previous page</string>
-    <string name="connectivity_network_tile_a11y_download">Download speed</string>
-    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
-    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <string name="dashboard_a11y_next_page">下一頁</string>
+    <string name="dashboard_a11y_previous_page">上一頁</string>
+    <string name="connectivity_network_tile_a11y_download">下載速度</string>
+    <string name="connectivity_network_tile_a11y_upload">上傳速度</string>
+    <string name="battery_temperature_tile_a11y_throttling">過熱降頻：<xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
     <plurals name="hardware_cpu_cores_tile_a11y_summary">
-        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
-        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> 個核心，最高頻率 <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
     </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">裝置型號</string>
-    <string name="hardware_cpu_tile_title">CPU Usage</string>
-    <string name="memory_ram_tile_title">記憶體使用情況</string>
+    <string name="hardware_cpu_tile_title">CPU 用量</string>
+    <string name="memory_ram_tile_title">記憶體用量</string>
     <string name="memory_storage_tile_title">內部儲存</string>
-    <string name="connectivity_network_tile_title">Network</string>
-    <string name="battery_temperature_tile_title">Temperature</string>
-    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
+    <string name="connectivity_network_tile_title">網路</string>
+    <string name="battery_temperature_tile_title">溫度</string>
+    <string name="hardware_cpu_cores_tile_title">CPU 核心</string>
 
     <!-- Dashboard editing -->
-    <string name="dashboard_edit_a11y_add_tile">Add to dashboard</string>
-    <string name="dashboard_edit_a11y_done">Done</string>
-    <string name="dashboard_edit_a11y_move_down">Move down</string>
-    <string name="dashboard_edit_a11y_move_left">Move left</string>
-    <string name="dashboard_edit_a11y_move_right">Move right</string>
-    <string name="dashboard_edit_a11y_move_up">Move up</string>
-    <string name="dashboard_edit_a11y_tile_added">Added to dashboard</string>
-    <string name="dashboard_edit_a11y_tile_position">Position %1$d of %2$d</string>
-    <string name="dashboard_edit_a11y_tile_position_selected">Selected, position %1$d of %2$d</string>
-    <string name="dashboard_edit_a11y_undo">Undo</string>
-    <string name="dashboard_edit_remove">Remove</string>
-    <string name="dashboard_edit_reset_tiles">Reset tiles</string>
-    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
-    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
-    <string name="dashboard_edit_title">Edit dashboard</string>
+    <string name="dashboard_edit_a11y_add_tile">新增至儀表板</string>
+    <string name="dashboard_edit_a11y_done">完成</string>
+    <string name="dashboard_edit_a11y_move_down">下移</string>
+    <string name="dashboard_edit_a11y_move_left">左移</string>
+    <string name="dashboard_edit_a11y_move_right">右移</string>
+    <string name="dashboard_edit_a11y_move_up">上移</string>
+    <string name="dashboard_edit_a11y_tile_added">已新增至儀表板</string>
+    <string name="dashboard_edit_a11y_tile_position">第 %1$d 個位置，共 %2$d 個</string>
+    <string name="dashboard_edit_a11y_tile_position_selected">已選取，第 %1$d 個位置，共 %2$d 個</string>
+    <string name="dashboard_edit_a11y_undo">復原</string>
+    <string name="dashboard_edit_remove">移除</string>
+    <string name="dashboard_edit_reset_tiles">重設圖塊</string>
+    <string name="dashboard_edit_summary">輕觸圖塊即可選取，拖曳可重新排序</string>
+    <string name="dashboard_edit_summary_keyboard">選取圖塊後，按 Ctrl + 方向鍵即可移動</string>
+    <string name="dashboard_edit_title">編輯儀表板</string>
 
     <!-- Explore Hub page -->
     <string name="system_page">系統</string>
-    <string name="system_page_description">Android version, build info</string>
+    <string name="system_page_description">Android 版本與組建資訊</string>
     <string name="device_page">裝置</string>
-    <string name="device_page_description">Brand, model, display and features</string>
+    <string name="device_page_description">品牌、型號、螢幕與功能</string>
     <string name="hardware_page">硬體</string>
-    <string name="hardware_page_description">CPU, GPU usage and frequencies</string>
+    <string name="hardware_page_description">CPU、GPU 用量與頻率</string>
     <string name="memory_page">記憶體</string>
-    <string name="memory_page_description">RAM and storage usage</string>
+    <string name="memory_page_description">RAM 與儲存空間用量</string>
     <string name="camera_page">相機</string>
-    <string name="camera_page_description">Lenses, megapixels and stabilization</string>
-    <string name="sensors_page">Sensors</string>
-    <string name="sensors_page_description">Accelerometer, light, proximity and more</string>
+    <string name="camera_page_description">鏡頭、畫素與防手震</string>
+    <string name="sensors_page">感測器</string>
+    <string name="sensors_page_description">加速度計、光線、距離感測器等</string>
     <string name="connectivity_page">連線</string>
-    <string name="connectivity_page_description">Wi-Fi, Bluetooth and network status</string>
+    <string name="connectivity_page_description">Wi-Fi、藍牙與網路狀態</string>
     <string name="battery_page">電池</string>
-    <string name="battery_page_description">Health, level, temperature and cycles</string>
+    <string name="battery_page_description">健康度、電量、溫度與循環次數</string>
     <string name="media_drm_page">媒體 DRM</string>
-    <string name="media_drm_page_description">Vendor, version and security level</string>
+    <string name="media_drm_page_description">供應商、版本與安全等級</string>
 
     <!-- System page -->
     <string name="system_android_category">Android</string>
-    <string name="system_build_category">Build</string>
-    <string name="system_status_category">Status</string>
+    <string name="system_build_category">組建</string>
+    <string name="system_status_category">狀態</string>
     <string name="system_android_version_headline">Android 版本</string>
-    <string name="system_api_level_headline">API level</string>
+    <string name="system_api_level_headline">API 級別</string>
     <string name="system_released_with_headline">出廠版本</string>
     <string name="system_min_target_sdk_headline">最低目標 SDK</string>
     <string name="system_performance_class_headline">效能類別</string>
@@ -152,19 +151,19 @@
     <string name="system_build_type_headline">組建類型</string>
     <string name="system_bootloader_version_headline">啟動載入程式</string>
     <string name="system_up_time_headline">開機累計時間</string>
-    <string name="system_boot_count_headline">Boot count</string>
+    <string name="system_boot_count_headline">開機次數</string>
     <string name="system_usb_debugging_headline">USB 偵錯</string>
     <string name="system_selinux_headline">SELinux</string>
     <string name="system_selinux_enforcing">強制</string>
     <string name="system_selinux_permissive">寬容</string>
-    <string name="system_advanced_protection_headline">Advanced Protection</string>
+    <string name="system_advanced_protection_headline">進階保護</string>
     <string name="system_extra_category">其他</string>
     <string name="system_treble_headline">Treble</string>
     <string name="system_seamless_updates_headline">無縫更新</string>
-    <string name="system_active_slot_headline">活動分割槽</string>
+    <string name="system_active_slot_headline">作用中插槽</string>
     <string name="system_root_headline">Root</string>
-    <string name="system_page_size_headline">Page size</string>
-    <string name="system_emulator_headline">Emulator</string>
+    <string name="system_page_size_headline">頁面大小</string>
+    <string name="system_emulator_headline">模擬器</string>
 
     <!-- Device page -->
     <string name="device_brand_headline">品牌</string>
@@ -172,24 +171,24 @@
     <string name="device_model_headline">型號</string>
     <string name="device_product_name_headline">產品代號</string>
     <string name="device_sku_headline">SKU</string>
-    <string name="device_type_headline">Device type</string>
-    <string name="device_type_phone">Phone</string>
-    <string name="device_type_tablet">Tablet</string>
-    <string name="device_type_foldable">Foldable</string>
-    <string name="device_type_computer">Computer</string>
-    <string name="device_type_television">TV</string>
-    <string name="device_type_watch">Watch</string>
-    <string name="device_type_automotive">Car</string>
-    <string name="device_display_type_built_in">Display</string>
-    <string name="device_display_type_inner">Inner display</string>
-    <string name="device_display_type_outer">Outer display</string>
-    <string name="device_display_type_external">External display</string>
+    <string name="device_type_headline">裝置類型</string>
+    <string name="device_type_phone">手機</string>
+    <string name="device_type_tablet">平板電腦</string>
+    <string name="device_type_foldable">摺疊式裝置</string>
+    <string name="device_type_computer">電腦</string>
+    <string name="device_type_television">電視</string>
+    <string name="device_type_watch">手錶</string>
+    <string name="device_type_automotive">汽車</string>
+    <string name="device_display_type_built_in">螢幕</string>
+    <string name="device_display_type_inner">內螢幕</string>
+    <string name="device_display_type_outer">外螢幕</string>
+    <string name="device_display_type_external">外接螢幕</string>
     <string name="device_display_numbered"><xliff:g id="display" example="Outer display">%1$s</xliff:g> #<xliff:g id="number" example="1">%2$d</xliff:g></string>
     <string name="device_display_name_headline">名稱</string>
     <string name="device_display_resolution_headline">解析度</string>
     <string name="device_display_size_headline">尺寸</string>
     <string name="device_display_aspect_ratio_headline">比例</string>
-    <string name="device_display_refresh_rate_headline">重新整理頻率</string>
+    <string name="device_display_refresh_rate_headline">更新率</string>
     <string name="device_display_pixel_density_headline">密度</string>
     <string name="device_display_current_density_headline">目前密度</string>
     <string name="device_display_default_density_headline">預設密度</string>
@@ -197,26 +196,26 @@
     <string name="device_display_default_orientation_portrait">縱向</string>
     <string name="device_display_default_orientation_landscape">橫向</string>
     <string name="device_display_supports_hdr_headline">HDR</string>
-    <string name="device_display_hdr_supported_with_ratio">Supported (<xliff:g id="ratio" example="2.5x">%s</xliff:g>)</string>
-    <string name="device_display_hdr_formats_headline">HDR formats</string>
-    <string name="device_display_supported_refresh_rates_headline">Supported refresh rates (Hz)</string>
-    <string name="device_display_adaptive_refresh_rate_headline">Adaptive refresh rate</string>
-    <string name="device_security_category">Security chip</string>
-    <string name="device_security_chip_manufacturer_headline">Manufacturer</string>
-    <string name="device_security_chip_model_headline">Model</string>
+    <string name="device_display_hdr_supported_with_ratio">支援（<xliff:g id="ratio" example="2.5x">%s</xliff:g>）</string>
+    <string name="device_display_hdr_formats_headline">HDR 格式</string>
+    <string name="device_display_supported_refresh_rates_headline">支援的更新率（Hz）</string>
+    <string name="device_display_adaptive_refresh_rate_headline">自動調整更新率</string>
+    <string name="device_security_category">安全晶片</string>
+    <string name="device_security_chip_manufacturer_headline">製造商</string>
+    <string name="device_security_chip_model_headline">型號</string>
     <string name="device_features_category">功能</string>
     <string name="device_fingerprint_authentication_headline">指紋辨識</string>
     <string name="device_face_authentication_headline">臉部辨識</string>
     <string name="device_vulkan_headline">Vulkan</string>
     <string name="device_file_based_encryption_headline">檔案級加密</string>
-    <string name="device_hardware_keystore_headline">Hardware-backed keystore</string>
+    <string name="device_hardware_keystore_headline">硬體金鑰儲存庫</string>
     <string name="device_strongbox_headline">StrongBox</string>
-    <string name="device_camera_privacy_switch_headline">Camera privacy switch</string>
-    <string name="device_microphone_privacy_switch_headline">Microphone privacy switch</string>
-    <string name="device_privacy_switch_software">Software</string>
-    <string name="device_privacy_switch_hardware">Hardware</string>
-    <string name="device_privacy_switch_software_and_hardware">Software and hardware</string>
-    <string name="device_npu_headline">Neural processing unit</string>
+    <string name="device_camera_privacy_switch_headline">相機隱私權開關</string>
+    <string name="device_microphone_privacy_switch_headline">麥克風隱私權開關</string>
+    <string name="device_privacy_switch_software">軟體</string>
+    <string name="device_privacy_switch_hardware">硬體</string>
+    <string name="device_privacy_switch_software_and_hardware">軟體與硬體</string>
+    <string name="device_npu_headline">神經處理單元</string>
 
     <!-- Hardware page -->
     <string name="hardware_cpu_category">CPU</string>
@@ -236,114 +235,114 @@
     <string name="hardware_gpu_category">GPU</string>
     <string name="hardware_gpu_vendor_headline">供應商</string>
     <string name="hardware_gpu_renderer_headline">渲染器</string>
-    <string name="hardware_gpu_gl_version_headline">OpenGL ES version</string>
-    <string name="hardware_gpu_vulkan_version_headline">Vulkan version</string>
+    <string name="hardware_gpu_gl_version_headline">OpenGL ES 版本</string>
+    <string name="hardware_gpu_vulkan_version_headline">Vulkan 版本</string>
 
     <!-- Memory page -->
     <string name="memory_ram_category">記憶體（RAM）</string>
     <string name="memory_ram_hardware_headline">硬體</string>
     <string name="memory_ram_total_headline">總計</string>
-    <string name="memory_ram_available_headline">可用模組</string>
+    <string name="memory_ram_available_headline">可用</string>
     <string name="memory_ram_used_headline">已用</string>
     <string name="memory_ram_usage_headline">用量</string>
-    <string name="memory_ram_low_ram_headline">Low RAM</string>
-    <string name="memory_ram_advertised_headline">Advertised</string>
+    <string name="memory_ram_low_ram_headline">低記憶體</string>
+    <string name="memory_ram_advertised_headline">標稱容量</string>
     <string name="memory_storage_category">內部儲存</string>
     <string name="memory_storage_hardware_headline">硬體</string>
     <string name="memory_storage_total_headline">總計</string>
-    <string name="memory_storage_available_headline">可用模組</string>
+    <string name="memory_storage_available_headline">可用</string>
     <string name="memory_storage_used_headline">已用</string>
     <string name="memory_storage_usage_headline">用量</string>
 
     <!-- Camera page -->
-    <string name="camera_a11y_view_features">View features</string>
-    <string name="camera_accuracy_note">部分裝置可能會報告不準確的相機規格。[深入了解](<xliff:g id="link" example="https://example.com">%s</xliff:g>)</string>
+    <string name="camera_a11y_view_features">檢視功能</string>
+    <string name="camera_accuracy_note">部分裝置可能會回報不準確的相機規格。[深入了解](<xliff:g id="link" example="https://example.com">%s</xliff:g>)</string>
     <string name="camera_lens_front">前置相機</string>
     <string name="camera_lens_back">後置相機</string>
     <string name="camera_lens_external">外部相機</string>
     <string name="camera_lens_numbered"><xliff:g id="lens" example="Back camera">%1$s</xliff:g> #<xliff:g id="number" example="1">%2$d</xliff:g></string>
-    <string name="camera_device_type_headline">Device type</string>
-    <string name="camera_device_type_built_in">Built-in</string>
-    <string name="camera_device_type_external">External</string>
-    <string name="camera_device_type_virtual">Virtual</string>
+    <string name="camera_device_type_headline">裝置類型</string>
+    <string name="camera_device_type_built_in">內建</string>
+    <string name="camera_device_type_external">外接</string>
+    <string name="camera_device_type_virtual">虛擬</string>
     <string name="camera_megapixels_headline">畫素（百萬）</string>
     <string name="camera_megapixels_value"><xliff:g example="16" id="number_of_megapixel">%d</xliff:g> Mpx</string>
     <string name="camera_megapixels_decimal_value"><xliff:g example="12.6" id="megapixels">%1$.1f</xliff:g> Mpx</string>
-    <string name="camera_sensor_size_headline">Sensor size</string>
+    <string name="camera_sensor_size_headline">感光元件尺寸</string>
     <string name="camera_sensor_size_value"><xliff:g example="8.0" id="width">%1$.1f</xliff:g> x <xliff:g example="6.0" id="height">%2$.1f</xliff:g> mm</string>
-    <string name="camera_focal_length_headline">Focal length</string>
-    <string name="camera_equivalent_focal_length_headline">Equivalent focal length (35 mm)</string>
+    <string name="camera_focal_length_headline">焦距</string>
+    <string name="camera_equivalent_focal_length_headline">等效焦距（35 mm）</string>
     <string name="camera_focal_length_value"><xliff:g example="2.71" id="millimeters">%1$s</xliff:g> mm</string>
-    <string name="camera_focal_length_with_equivalent_value"><xliff:g example="5.28" id="millimeters">%1$s</xliff:g> mm (<xliff:g example="23" id="equivalent_millimeters">%2$d</xliff:g> mm equivalent)</string>
-    <string name="camera_field_of_view_headline">Field of view</string>
+    <string name="camera_focal_length_with_equivalent_value"><xliff:g example="5.28" id="millimeters">%1$s</xliff:g> mm（等效 <xliff:g example="23" id="equivalent_millimeters">%2$d</xliff:g> mm）</string>
+    <string name="camera_field_of_view_headline">視角</string>
     <string name="camera_field_of_view_value"><xliff:g example="84" id="degrees">%1$d</xliff:g>°</string>
     <string name="camera_available_apertures_headline">可用光圈</string>
-    <string name="camera_hardware_level_headline">Hardware level</string>
-    <string name="camera_hardware_level_legacy">Legacy</string>
-    <string name="camera_hardware_level_limited">Limited</string>
-    <string name="camera_hardware_level_full">Full</string>
-    <string name="camera_hardware_level_3">Level 3</string>
-    <string name="camera_hardware_level_external">External</string>
-    <string name="camera_hdr_formats_headline">HDR formats</string>
-    <string name="camera_autofocus_headline">Autofocus</string>
+    <string name="camera_hardware_level_headline">硬體層級</string>
+    <string name="camera_hardware_level_legacy">舊版</string>
+    <string name="camera_hardware_level_limited">有限</string>
+    <string name="camera_hardware_level_full">完整</string>
+    <string name="camera_hardware_level_3">等級 3</string>
+    <string name="camera_hardware_level_external">外接</string>
+    <string name="camera_hdr_formats_headline">HDR 格式</string>
+    <string name="camera_autofocus_headline">自動對焦</string>
     <string name="camera_ois_headline">光學防手震（OIS）</string>
     <string name="camera_eis_headline">電子防手震（EIS）</string>
     <string name="camera_flash_headline">閃光燈</string>
-    <string name="camera_low_light_boost_headline">Low light boost</string>
-    <string name="camera_raw_capture_headline">RAW capture</string>
-    <string name="camera_features_headline">Features</string>
+    <string name="camera_low_light_boost_headline">低光源增強</string>
+    <string name="camera_raw_capture_headline">RAW 拍攝</string>
+    <string name="camera_features_headline">功能</string>
 
     <!-- Sensors page -->
-    <string name="sensor_a11y_view_details">View details</string>
-    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
-    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
-    <string name="sensor_accelerometer_headline">Accelerometer</string>
-    <string name="sensor_gyroscope_headline">Gyroscope</string>
-    <string name="sensor_magnetic_field_headline">Magnetic field</string>
-    <string name="sensor_pressure_headline">Barometer</string>
-    <string name="sensor_proximity_headline">Proximity</string>
-    <string name="sensor_light_headline">Ambient light</string>
-    <string name="sensor_ambient_temperature_headline">Ambient temperature</string>
-    <string name="sensor_relative_humidity_headline">Relative humidity</string>
-    <string name="sensor_gravity_headline">Gravity</string>
-    <string name="sensor_linear_acceleration_headline">Linear acceleration</string>
-    <string name="sensor_step_counter_headline">Step counter</string>
-    <string name="sensor_hinge_angle_headline">Hinge angle</string>
-    <string name="sensor_readings_headline">Readings</string>
-    <string name="sensor_vendor_headline">Vendor</string>
-    <string name="sensor_type_headline">Type</string>
-    <string name="sensor_max_range_headline">Max range</string>
-    <string name="sensor_resolution_headline">Resolution</string>
-    <string name="sensor_power_headline">Power</string>
+    <string name="sensor_a11y_view_details">檢視詳細資訊</string>
+    <string name="sensor_a11y_hinge_at">轉軸角度為 <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">正在等待轉軸角度</string>
+    <string name="sensor_accelerometer_headline">加速度計</string>
+    <string name="sensor_gyroscope_headline">陀螺儀</string>
+    <string name="sensor_magnetic_field_headline">磁場</string>
+    <string name="sensor_pressure_headline">氣壓計</string>
+    <string name="sensor_proximity_headline">距離</string>
+    <string name="sensor_light_headline">環境光</string>
+    <string name="sensor_ambient_temperature_headline">環境溫度</string>
+    <string name="sensor_relative_humidity_headline">相對濕度</string>
+    <string name="sensor_gravity_headline">重力</string>
+    <string name="sensor_linear_acceleration_headline">線性加速度</string>
+    <string name="sensor_step_counter_headline">計步器</string>
+    <string name="sensor_hinge_angle_headline">轉軸角度</string>
+    <string name="sensor_readings_headline">讀數</string>
+    <string name="sensor_vendor_headline">供應商</string>
+    <string name="sensor_type_headline">類型</string>
+    <string name="sensor_max_range_headline">最大範圍</string>
+    <string name="sensor_resolution_headline">解析度</string>
+    <string name="sensor_power_headline">耗電量</string>
     <string name="sensor_power_value">%s mA</string>
-    <string name="sensor_version_headline">Version</string>
+    <string name="sensor_version_headline">版本</string>
 
     <!-- Connectivity page -->
-    <string name="connectivity_a11y_view_paired_devices">View paired devices</string>
+    <string name="connectivity_a11y_view_paired_devices">檢視已配對裝置</string>
     <string name="connectivity_network_category">網路</string>
     <string name="connectivity_type_headline">網路類型</string>
     <string name="connectivity_type_cellular">行動網路</string>
-    <string name="connectivity_type_ethernet">Ethernet</string>
+    <string name="connectivity_type_ethernet">乙太網路</string>
     <string name="connectivity_type_usb">USB</string>
-    <string name="connectivity_type_bluetooth">Bluetooth</string>
+    <string name="connectivity_type_bluetooth">藍牙</string>
     <string name="connectivity_download_speed_headline">下載速度</string>
     <string name="connectivity_upload_speed_headline">上傳速度</string>
     <string name="connectivity_vpn_headline">VPN</string>
-    <string name="connectivity_vpn_connected">Connected</string>
-    <string name="connectivity_vpn_disconnected">Disconnected</string>
-    <string name="connectivity_metered_headline">Network usage</string>
-    <string name="connectivity_metered">Metered</string>
-    <string name="connectivity_unmetered">Unmetered</string>
-    <string name="connectivity_captive_portal_headline">Network sign-in</string>
-    <string name="connectivity_captive_portal_sign_in_required">Sign in required</string>
-    <string name="connectivity_captive_portal_not_required">Not required</string>
-    <string name="connectivity_restricted_network_headline">Restricted network</string>
+    <string name="connectivity_vpn_connected">已連線</string>
+    <string name="connectivity_vpn_disconnected">未連線</string>
+    <string name="connectivity_metered_headline">網路用量</string>
+    <string name="connectivity_metered">計量</string>
+    <string name="connectivity_unmetered">不計量</string>
+    <string name="connectivity_captive_portal_headline">網路登入</string>
+    <string name="connectivity_captive_portal_sign_in_required">需要登入</string>
+    <string name="connectivity_captive_portal_not_required">不需要</string>
+    <string name="connectivity_restricted_network_headline">受限網路</string>
     <string name="connectivity_wifi_category">Wi‑Fi</string>
     <string name="connectivity_ssid_headline">SSID</string>
     <string name="connectivity_ssid_hidden_value">隱藏的 SSID</string>
-    <string name="connectivity_wifi_security_headline">Security</string>
-    <string name="connectivity_wifi_security_none">None</string>
-    <string name="connectivity_wifi_security_wpa3_enterprise_192_bit">WPA3-Enterprise 192-bit</string>
+    <string name="connectivity_wifi_security_headline">安全性</string>
+    <string name="connectivity_wifi_security_none">無</string>
+    <string name="connectivity_wifi_security_wpa3_enterprise_192_bit">WPA3-Enterprise 192 位元</string>
     <string name="connectivity_frequency_headline">頻率</string>
     <string name="connectivity_signal_strength_headline">訊號強度</string>
     <string name="connectivity_signal_weak">較弱</string>
@@ -360,83 +359,83 @@
     <string name="connectivity_dns_headline">DNS</string>
     <string name="connectivity_dhcp_lease_time_headline">DHCP 租約期限</string>
     <string name="connectivity_lease_time_more_than_a_week">超過一週：<xliff:g id="seconds">%d</xliff:g> 秒</string>
-    <string name="connectivity_location_permission_explainer">需要精確位置許可權才能顯示 Wi-Fi SSID。</string>
-    <string name="connectivity_mobile_network_category">Mobile network</string>
-    <string name="connectivity_carrier_headline">Carrier</string>
-    <string name="connectivity_carrier_no_sim">No SIM</string>
-    <string name="connectivity_carrier_sim_locked">SIM is locked</string>
-    <string name="connectivity_carrier_sim_unusable">Unusable SIM</string>
-    <string name="connectivity_carrier_sim_invalid">Invalid card</string>
-    <string name="connectivity_mobile_network_type_headline">Mobile data network type</string>
-    <string name="connectivity_sim_support_headline">SIM support</string>
-    <string name="connectivity_sim_support_single_sim">Single SIM</string>
+    <string name="connectivity_location_permission_explainer">如果沒有精確位置權限，將無法顯示目前的 Wi‑Fi SSID。</string>
+    <string name="connectivity_mobile_network_category">行動網路</string>
+    <string name="connectivity_carrier_headline">電信業者</string>
+    <string name="connectivity_carrier_no_sim">無 SIM 卡</string>
+    <string name="connectivity_carrier_sim_locked">SIM 卡已鎖定</string>
+    <string name="connectivity_carrier_sim_unusable">無法使用 SIM 卡</string>
+    <string name="connectivity_carrier_sim_invalid">無效的卡片</string>
+    <string name="connectivity_mobile_network_type_headline">行動資料網路類型</string>
+    <string name="connectivity_sim_support_headline">SIM 卡支援</string>
+    <string name="connectivity_sim_support_single_sim">單 SIM 卡</string>
     <string name="connectivity_sim_support_esim">eSIM</string>
-    <string name="connectivity_sim_support_dual_sim">Dual SIM</string>
-    <string name="connectivity_sim_support_dual_sim_and_esim">Dual SIM &amp; eSIM</string>
-    <string name="connectivity_sim_support_dual_sim_and_dual_esim">Dual SIM &amp; dual eSIM</string>
+    <string name="connectivity_sim_support_dual_sim">雙 SIM 卡</string>
+    <string name="connectivity_sim_support_dual_sim_and_esim">雙 SIM 卡與 eSIM</string>
+    <string name="connectivity_sim_support_dual_sim_and_dual_esim">雙 SIM 卡與雙 eSIM</string>
     <string name="connectivity_bluetooth_category">藍牙</string>
     <string name="connectivity_bluetooth_name_headline">名稱</string>
     <string name="connectivity_bluetooth_status_headline">狀態</string>
     <string name="connectivity_bluetooth_low_energy_headline">低功耗藍牙連線</string>
-    <string name="connectivity_bluetooth_paired_devices_headline">Paired devices</string>
+    <string name="connectivity_bluetooth_paired_devices_headline">已配對的裝置</string>
     <string name="connectivity_bluetooth_mac_address_headline">MAC 位址</string>
     <string name="connectivity_bluetooth_turn_on_bluetooth">開啟藍牙</string>
     <string name="connectivity_bluetooth_status_enabled">已啟用</string>
     <string name="connectivity_bluetooth_status_disabled">已停用</string>
     <string name="connectivity_bluetooth_status_turning_on">正在開啟</string>
     <string name="connectivity_bluetooth_status_turning_off">正在關閉</string>
-    <string name="connectivity_bluetooth_permission_explainer">需要 \"鄰近裝置\" 權限才能顯示某些藍牙資訊。</string>
-    <string name="connectivity_features_category">Features</string>
-    <string name="connectivity_thread_network_headline">Thread network</string>
-    <string name="connectivity_ble_channel_sounding_headline">Bluetooth channel sounding</string>
-    <string name="connectivity_uwb_headline">Ultra-wideband</string>
+    <string name="connectivity_bluetooth_permission_explainer">如果沒有「鄰近裝置」權限，應用程式將無法顯示藍牙詳細資訊。</string>
+    <string name="connectivity_features_category">功能</string>
+    <string name="connectivity_thread_network_headline">Thread 網路</string>
+    <string name="connectivity_ble_channel_sounding_headline">藍牙通道探測</string>
+    <string name="connectivity_uwb_headline">超寬頻</string>
 
     <!-- Battery page -->
-    <string name="battery_condition_category">Condition</string>
-    <string name="battery_charge_category">Charge</string>
-    <string name="battery_thermal_category">Thermal</string>
-    <string name="battery_visualize">Visualize</string>
+    <string name="battery_condition_category">狀況</string>
+    <string name="battery_charge_category">充電</string>
+    <string name="battery_thermal_category">溫控</string>
+    <string name="battery_visualize">視覺化</string>
     <string name="battery_health_headline">健康</string>
     <string name="battery_status_headline">狀態</string>
     <string name="battery_level_headline">電量</string>
     <string name="battery_source_headline">電源</string>
     <string name="battery_current_headline">電流</string>
-    <string name="battery_power_headline">電源</string>
+    <string name="battery_power_headline">功率</string>
     <string name="battery_voltage_headline">電壓</string>
     <string name="battery_temperature_headline">溫度</string>
-    <string name="battery_thermal_throttling_headline">Thermal throttling</string>
-    <string name="battery_thermal_throttling_none">None</string>
-    <string name="battery_thermal_throttling_light">Light</string>
-    <string name="battery_thermal_throttling_moderate">Moderate</string>
-    <string name="battery_thermal_throttling_severe">Severe</string>
-    <string name="battery_thermal_throttling_critical">Critical</string>
-    <string name="battery_thermal_throttling_emergency">Emergency</string>
-    <string name="battery_thermal_throttling_shutdown">Shutdown</string>
+    <string name="battery_thermal_throttling_headline">過熱降頻</string>
+    <string name="battery_thermal_throttling_none">無</string>
+    <string name="battery_thermal_throttling_light">輕微</string>
+    <string name="battery_thermal_throttling_moderate">中度</string>
+    <string name="battery_thermal_throttling_severe">嚴重</string>
+    <string name="battery_thermal_throttling_critical">危急</string>
+    <string name="battery_thermal_throttling_emergency">緊急</string>
+    <string name="battery_thermal_throttling_shutdown">關機</string>
     <string name="battery_technology_headline">電池技術</string>
-    <string name="battery_cycle_count_headline">Cycle count</string>
-    <string name="battery_capacity_headline">Capacity</string>
+    <string name="battery_cycle_count_headline">循環次數</string>
+    <string name="battery_capacity_headline">容量</string>
     <string name="battery_health_with_capacity"><xliff:g id="health" example="Good">%1$s</xliff:g> (<xliff:g id="capacity" example="98%">%2$s</xliff:g>)</string>
     <string name="battery_current_display_value"><xliff:g id="current" example="304">%1$d</xliff:g> mA</string>
     <string name="battery_capacity_display_value"><xliff:g id="capacity" example="4890">%1$d</xliff:g> mAh</string>
     <string name="battery_voltage_display_value"><xliff:g id="voltage" example="4.384">%1$.3f</xliff:g> V</string>
     <string name="battery_power_display_value"><xliff:g id="power" example="18">%1$.2f</xliff:g> W</string>
-    <string name="battery_power_not_charging">不在充電</string>
-    <string name="battery_status_not_charging">不在充電</string>
+    <string name="battery_power_not_charging">未充電</string>
+    <string name="battery_status_not_charging">未充電</string>
     <string name="battery_status_charging">正在充電</string>
     <string name="battery_status_discharging">正在放電</string>
-    <string name="battery_status_full">已充滿</string>
-    <string name="battery_level_full_by">Full by <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
-    <string name="battery_level_done_charging">Done charging</string>
-    <string name="battery_level_done_charging_by">Done charging by <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
+    <string name="battery_status_full">已充飽</string>
+    <string name="battery_level_full_by">預計 <xliff:g id="time" example="5:30 PM">%1$s</xliff:g> 充飽</string>
+    <string name="battery_level_done_charging">已完成充電</string>
+    <string name="battery_level_done_charging_by">預計 <xliff:g id="time" example="5:30 PM">%1$s</xliff:g> 完成充電</string>
     <string name="battery_health_good">良好</string>
     <string name="battery_health_overheated">過熱</string>
     <string name="battery_health_dead">失效</string>
-    <string name="battery_health_overvoltage">過壓</string>
+    <string name="battery_health_overvoltage">電壓過高</string>
     <string name="battery_health_unspecified_failure">未知故障</string>
     <string name="battery_health_cold">低溫</string>
-    <string name="battery_health_capacity_reduced">Capacity reduced</string>
-    <string name="battery_health_undetectable">Can\'t detect</string>
-    <string name="battery_health_recalibrating">Recalibrating</string>
+    <string name="battery_health_capacity_reduced">容量已降低</string>
+    <string name="battery_health_undetectable">無法偵測</string>
+    <string name="battery_health_recalibrating">重新校正中</string>
     <string name="battery_source_ac">充電器（AC）</string>
     <string name="battery_source_usb">USB</string>
     <string name="battery_source_wireless">無線</string>
@@ -444,122 +443,122 @@
     <!-- Media DRM page -->
     <string name="media_drm_algorithms_headline">演算法</string>
     <string name="media_drm_device_unique_id_headline">裝置唯一識別碼</string>
-    <string name="media_drm_system_id_headline">System ID</string>
+    <string name="media_drm_system_id_headline">系統 ID</string>
     <string name="media_drm_vendor_headline">供應商</string>
     <string name="media_drm_version_headline">版本</string>
     <string name="media_drm_security_level_headline">安全等級</string>
-    <string name="media_drm_hdcp_level_headline">HDCP level</string>
-    <string name="media_drm_max_hdcp_level_headline">Maximum HDCP level</string>
-    <string name="media_drm_hdcp_none">None</string>
-    <string name="media_drm_hdcp_no_digital_output">No digital output</string>
+    <string name="media_drm_hdcp_level_headline">HDCP 等級</string>
+    <string name="media_drm_max_hdcp_level_headline">最高 HDCP 等級</string>
+    <string name="media_drm_hdcp_none">無</string>
+    <string name="media_drm_hdcp_no_digital_output">無數位輸出</string>
 
     <!-- Search -->
-    <string name="search_a11y_clear">Clear search</string>
-    <string name="search_a11y_field">Search</string>
-    <string name="search_a11y_results_available">Results below</string>
-    <string name="search_action">Search</string>
-    <string name="search_prompt">Search Inware</string>
-    <string name="search_empty_hint">Search by name or category</string>
-    <string name="search_no_results">No results found</string>
-    <string name="search_shortcut">Search</string>
+    <string name="search_a11y_clear">清除搜尋</string>
+    <string name="search_a11y_field">搜尋</string>
+    <string name="search_a11y_results_available">下方有搜尋結果</string>
+    <string name="search_action">搜尋</string>
+    <string name="search_prompt">搜尋 Inware</string>
+    <string name="search_empty_hint">依名稱或類別搜尋</string>
+    <string name="search_no_results">找不到結果</string>
+    <string name="search_shortcut">搜尋</string>
     <string name="search_result_breadcrumb"><xliff:g id="page" example="System">%1$s</xliff:g> &gt; <xliff:g id="category" example="Android">%2$s</xliff:g></string>
 
     <!-- Settings Hub page -->
     <string name="settings_general_entry_headline">一般</string>
-    <string name="settings_general_entry_description">安全性、剪貼簿和單位設定</string>
+    <string name="settings_general_entry_description">安全性、剪貼簿、觸覺回饋與單位</string>
     <string name="settings_appearance_entry_headline">外觀</string>
-    <string name="settings_appearance_entry_description">暗色模式與配色</string>
-    <string name="settings_data_privacy_entry_headline">Data &amp; privacy</string>
-    <string name="settings_data_privacy_entry_description">Optional data sharing and data controls</string>
+    <string name="settings_appearance_entry_description">深色模式與配色</string>
+    <string name="settings_data_privacy_entry_headline">資料與隱私權</string>
+    <string name="settings_data_privacy_entry_description">選擇性資料分享與資料控制</string>
     <string name="settings_shizuku_entry_headline">Shizuku</string>
-    <string name="settings_shizuku_entry_description">Status and access</string>
+    <string name="settings_shizuku_entry_description">狀態與存取權</string>
     <string name="settings_about_entry_headline">關於</string>
 
     <!-- General Settings -->
     <string name="settings_general_security_category">安全性</string>
-    <string name="settings_general_block_screen_capture_headline">阻止螢幕截圖</string>
-    <string name="settings_general_block_screen_capture_description">阻止擷取螢幕內容</string>
+    <string name="settings_general_block_screen_capture_headline">封鎖螢幕截圖</string>
+    <string name="settings_general_block_screen_capture_description">防止擷取螢幕內容</string>
     <string name="settings_general_hide_3rd_party_overlays_headline">隱藏第三方重疊圖層</string>
     <string name="settings_general_hide_3rd_party_overlays_description">隱藏非系統應用程式建立的重疊圖層</string>
-    <string name="settings_general_interactive_haptics_category">Interactive haptics</string>
-    <string name="settings_general_feedback_level_headline">Touch feedback</string>
-    <string name="settings_general_feedback_level_description">Vibrate on touch interactions</string>
-    <string name="settings_general_feedback_level_none">None</string>
-    <string name="settings_general_feedback_level_minimal">Minimal</string>
-    <string name="settings_general_feedback_level_default">Default</string>
-    <string name="settings_general_feedback_level_expressive">Expressive</string>
+    <string name="settings_general_interactive_haptics_category">互動觸覺回饋</string>
+    <string name="settings_general_feedback_level_headline">觸控回饋</string>
+    <string name="settings_general_feedback_level_description">觸控互動時震動</string>
+    <string name="settings_general_feedback_level_none">無</string>
+    <string name="settings_general_feedback_level_minimal">輕微</string>
+    <string name="settings_general_feedback_level_default">預設</string>
+    <string name="settings_general_feedback_level_expressive">豐富</string>
     <string name="settings_general_units_category">單位</string>
     <string name="settings_general_temperature_headline">溫度</string>
-    <string name="settings_general_temperature_celsius">Celsius</string>
-    <string name="settings_general_temperature_fahrenheit">Fahrenheit</string>
-    <string name="settings_general_temperature_kelvin">Kelvin</string>
+    <string name="settings_general_temperature_celsius">攝氏</string>
+    <string name="settings_general_temperature_fahrenheit">華氏</string>
+    <string name="settings_general_temperature_kelvin">克氏</string>
 
     <!-- Appearance Settings -->
-    <string name="settings_appearance_dark_mode_headline">暗色模式</string>
+    <string name="settings_appearance_dark_mode_headline">深色模式</string>
     <string name="settings_appearance_dark_mode_off">關閉</string>
     <string name="settings_appearance_dark_mode_on">開啟</string>
-    <string name="settings_appearance_dark_mode_follow_system">跟隨系統</string>
+    <string name="settings_appearance_dark_mode_follow_system">依系統設定</string>
     <string name="settings_appearance_dynamic_colors_headline">使用系統配色</string>
-    <string name="settings_appearance_dynamic_colors_description">使用由系統提供的配色方案</string>
-    <string name="settings_appearance_pure_black_headline">暗色模式時使用純黑</string>
-    <string name="settings_appearance_pure_black_description">將暗色模式背景替換為純黑</string>
-    <string name="settings_appearance_system_fonts_headline">Use system fonts</string>
-    <string name="settings_appearance_system_fonts_description">Use fonts provided by your device</string>
+    <string name="settings_appearance_dynamic_colors_description">使用系統提供的配色</string>
+    <string name="settings_appearance_pure_black_headline">深色模式時使用純黑</string>
+    <string name="settings_appearance_pure_black_description">將深色模式背景替換為純黑</string>
+    <string name="settings_appearance_system_fonts_headline">使用系統字型</string>
+    <string name="settings_appearance_system_fonts_description">使用裝置提供的字型</string>
 
     <!-- Data and Privacy Settings -->
-    <string name="settings_data_privacy_optional_data_category">Data sharing</string>
-    <string name="settings_data_privacy_usage_analytics_headline">Usage analytics</string>
-    <string name="settings_data_privacy_usage_analytics_description">Used to guide improvements to Inware\'s features and performance</string>
-    <string name="settings_data_privacy_crash_reports_headline">Send crash reports</string>
-    <string name="settings_data_privacy_crash_reports_description">Used to identify, investigate, and fix crashes more effectively</string>
-    <string name="settings_data_privacy_reset_app_identity">Reset app identity</string>
-    <string name="settings_data_privacy_reset_app_identity_failed">Couldn\'t reset app identity. Try again.</string>
-    <string name="settings_data_privacy_consent_save_failed">Couldn\'t save your choice. Try again.</string>
+    <string name="settings_data_privacy_optional_data_category">資料分享</string>
+    <string name="settings_data_privacy_usage_analytics_headline">使用分析</string>
+    <string name="settings_data_privacy_usage_analytics_description">用於協助改進 Inware 的功能與效能</string>
+    <string name="settings_data_privacy_crash_reports_headline">傳送當機報告</string>
+    <string name="settings_data_privacy_crash_reports_description">用於更有效地辨識、調查及修正當機問題</string>
+    <string name="settings_data_privacy_reset_app_identity">重設應用程式識別資訊</string>
+    <string name="settings_data_privacy_reset_app_identity_failed">無法重設應用程式識別資訊，請再試一次。</string>
+    <string name="settings_data_privacy_consent_save_failed">無法儲存您的選擇，請再試一次。</string>
 
     <!-- Shizuku Settings -->
-    <string name="settings_shizuku_switch_title">Use Shizuku</string>
-    <string name="settings_shizuku_status_category">Status</string>
-    <string name="settings_shizuku_service_headline">Service</string>
-    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, running</string>
-    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, not running</string>
-    <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> needs an update</string>
-    <string name="settings_shizuku_service_inware_needs_update">Inware needs an update</string>
-    <string name="settings_shizuku_service_not_installed">Not installed</string>
-    <string name="settings_shizuku_access_headline">Access</string>
-    <string name="settings_shizuku_access_allowed">Allowed</string>
-    <string name="settings_shizuku_access_not_allowed">Not allowed</string>
-    <string name="settings_shizuku_access_blocked">Blocked, allow Inware from Shizuku or Porter</string>
-    <string name="settings_shizuku_running_as_headline">Running as</string>
+    <string name="settings_shizuku_switch_title">使用 Shizuku</string>
+    <string name="settings_shizuku_status_category">狀態</string>
+    <string name="settings_shizuku_service_headline">服務</string>
+    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>，執行中</string>
+    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>，未執行</string>
+    <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> 需要更新</string>
+    <string name="settings_shizuku_service_inware_needs_update">Inware 需要更新</string>
+    <string name="settings_shizuku_service_not_installed">未安裝</string>
+    <string name="settings_shizuku_access_headline">存取權</string>
+    <string name="settings_shizuku_access_allowed">已允許</string>
+    <string name="settings_shizuku_access_not_allowed">未允許</string>
+    <string name="settings_shizuku_access_blocked">已封鎖，請從 Shizuku 或 Porter 允許 Inware</string>
+    <string name="settings_shizuku_running_as_headline">執行身分</string>
     <string name="settings_shizuku_running_as_uid">UID <xliff:g id="uid" example="2000">%1$d</xliff:g></string>
-    <string name="settings_shizuku_open_app">Open <xliff:g id="app" example="Shizuku">%1$s</xliff:g></string>
+    <string name="settings_shizuku_open_app">開啟 <xliff:g id="app" example="Shizuku">%1$s</xliff:g></string>
 
     <!-- Live stats Settings -->
-    <string name="live_stats_a11y_add">Add stat</string>
-    <string name="live_stats_a11y_remove">Remove <xliff:g id="stat" example="CPU usage">%1$s</xliff:g></string>
-    <string name="live_stats_title">Live stats</string>
-    <string name="live_stats_summary">Notification and stats</string>
-    <string name="live_stats_switch_title">Use Live stats</string>
-    <string name="live_stats_note_wide_stats">Some stats need more room, so they only fit next to one other stat</string>
-    <string name="live_stats_stat_ram_used">RAM used</string>
-    <string name="live_stats_stat_ram_usage">RAM usage</string>
-    <string name="live_stats_notifications_off_title">Notifications are off</string>
-    <string name="live_stats_notifications_off_body">Live stats needs notifications to show your stats</string>
-    <string name="live_stats_restricted_title">Battery use is restricted</string>
-    <string name="live_stats_restricted_body">Live stats can\'t run while battery use for Inware is set to Restricted</string>
-    <string name="live_stats_restricted_action">Open battery settings</string>
-    <string name="live_stats_channel_description">Shows the stats you pick in Live stats</string>
+    <string name="live_stats_a11y_add">新增統計項目</string>
+    <string name="live_stats_a11y_remove">移除 <xliff:g id="stat" example="CPU usage">%1$s</xliff:g></string>
+    <string name="live_stats_title">即時統計</string>
+    <string name="live_stats_summary">通知與統計項目</string>
+    <string name="live_stats_switch_title">使用即時統計</string>
+    <string name="live_stats_note_wide_stats">部分統計項目需要較多空間，因此旁邊只能再放一個項目</string>
+    <string name="live_stats_stat_ram_used">已用 RAM</string>
+    <string name="live_stats_stat_ram_usage">RAM 用量</string>
+    <string name="live_stats_notifications_off_title">通知已關閉</string>
+    <string name="live_stats_notifications_off_body">即時統計需要開啟通知才能顯示統計項目</string>
+    <string name="live_stats_restricted_title">電池用量受到限制</string>
+    <string name="live_stats_restricted_body">當 Inware 的電池用量設為「受限制」時，無法執行即時統計</string>
+    <string name="live_stats_restricted_action">開啟電池設定</string>
+    <string name="live_stats_channel_description">顯示您在即時統計中選擇的統計項目</string>
     <!-- Short labels drawn under each value in the notification. Keep them as short as possible. -->
-    <string name="live_stats_label_battery_level">Battery</string>
-    <string name="live_stats_label_battery_temperature">Temp</string>
-    <string name="live_stats_label_battery_voltage">Voltage</string>
-    <string name="live_stats_label_battery_current">Current</string>
-    <string name="live_stats_label_battery_power">Power</string>
+    <string name="live_stats_label_battery_level">電量</string>
+    <string name="live_stats_label_battery_temperature">溫度</string>
+    <string name="live_stats_label_battery_voltage">電壓</string>
+    <string name="live_stats_label_battery_current">電流</string>
+    <string name="live_stats_label_battery_power">功率</string>
     <string name="live_stats_label_cpu_usage">CPU</string>
-    <string name="live_stats_label_ram_used">RAM used</string>
+    <string name="live_stats_label_ram_used">已用 RAM</string>
     <string name="live_stats_label_ram_usage">RAM</string>
-    <string name="live_stats_label_download_speed">Download</string>
-    <string name="live_stats_label_upload_speed">Upload</string>
-    <string name="live_stats_label_thermal_status">Throttling</string>
+    <string name="live_stats_label_download_speed">下載</string>
+    <string name="live_stats_label_upload_speed">上傳</string>
+    <string name="live_stats_label_thermal_status">降頻</string>
     <string name="live_stats_unit_volts">V</string>
     <string name="live_stats_unit_milliamps">mA</string>
     <string name="live_stats_unit_watts">W</string>
@@ -574,12 +573,12 @@
     <string name="settings_about_button_twitter">Twitter</string>
     <string name="settings_about_button_website">網站</string>
     <string name="settings_about_button_email">電子郵件</string>
-    <string name="settings_about_thanks_to_category">鳴謝</string>
+    <string name="settings_about_thanks_to_category">致謝</string>
     <string name="settings_about_translate_title">協助翻譯 Inware</string>
     <string name="settings_about_translate_summary">加入社群專案，一起在地化新功能。</string>
     <string name="settings_about_translate_action">開啟專案</string>
-    <string name="settings_developer_options_warning_title">啟用開發者選項？</string>
-    <string name="settings_developer_options_warning_message">開發者選項包含進階設定，可能影響應用程式穩定性與效能。\n\n僅在您了解潛在風險時啟用。</string>
+    <string name="settings_developer_options_warning_title">啟用開發人員選項？</string>
+    <string name="settings_developer_options_warning_message">開發人員選項包含進階設定，可能影響應用程式穩定性與效能。\n\n僅在您了解潛在風險時啟用。</string>
     <string name="settings_developer_options_warning_proceed">繼續</string>
 
     <!--
@@ -591,13 +590,13 @@
     <string name="legacy_new_version_dialog_message">升級到最新版本以獲得更好的體驗</string>
     <string name="legacy_update">升級</string>
     <string name="legacy_later">稍後</string>
-    <string name="legacy_shake_to_report_category">搖一搖報告問題</string>
-    <string name="legacy_shake_to_send_feedback">搖一搖傳送意見</string>
-    <string name="legacy_shake_to_send_feedback_summary">在任意介面搖動裝置來快速傳送意見</string>
+    <string name="legacy_shake_to_report_category">搖一搖回報問題</string>
+    <string name="legacy_shake_to_send_feedback">搖一搖傳送意見反應</string>
+    <string name="legacy_shake_to_send_feedback_summary">在任何畫面搖動裝置以快速傳送意見反應</string>
     <string name="legacy_sensitivity">敏感度</string>
-    <string name="legacy_notifications_category_description">啟用推送通知</string>
+    <string name="legacy_notifications_category_description">切換推播通知</string>
     <string name="legacy_experimental_category_description">未釋出的功能，可能不穩定</string>
-    <string name="legacy_shake_to_report_category_description">搖動裝置以傳送意見</string>
+    <string name="legacy_shake_to_report_category_description">搖動裝置以傳送意見反應</string>
     <string name="legacy_identifiers">裝置識別碼</string>
     <string name="legacy_stopped">已停止</string>
     <string name="legacy_augmented_reality">擴增實境</string>
