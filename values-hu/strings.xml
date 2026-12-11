@@ -75,21 +75,21 @@
     <!-- Dashboard tiles -->
     <string name="dashboard_a11y_next_page">Következő oldal</string>
     <string name="dashboard_a11y_previous_page">Előző oldal</string>
-    <string name="connectivity_network_tile_a11y_download">Download speed</string>
-    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
-    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <string name="connectivity_network_tile_a11y_download">Letöltési sebesség</string>
+    <string name="connectivity_network_tile_a11y_upload">Feltöltési sebesség</string>
+    <string name="battery_temperature_tile_a11y_throttling">Hőmérséklet miatti korlátozás: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
     <plurals name="hardware_cpu_cores_tile_a11y_summary">
-        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
-        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> mag, legmagasabb frekvencia <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> mag, legmagasabb frekvencia <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
     </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Eszközmodell</string>
     <string name="hardware_cpu_tile_title">CPU-használat</string>
     <string name="memory_ram_tile_title">Memóriahasználat</string>
     <string name="memory_storage_tile_title">Belső tárhely</string>
-    <string name="connectivity_network_tile_title">Network</string>
-    <string name="battery_temperature_tile_title">Temperature</string>
-    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
+    <string name="connectivity_network_tile_title">Hálózat</string>
+    <string name="battery_temperature_tile_title">Hőmérséklet</string>
+    <string name="hardware_cpu_cores_tile_title">CPU-magok</string>
 
     <!-- Dashboard editing -->
     <string name="dashboard_edit_a11y_add_tile">Hozzáadás az irányítópulthoz</string>
@@ -104,8 +104,8 @@
     <string name="dashboard_edit_a11y_undo">Visszavonás</string>
     <string name="dashboard_edit_remove">Eltávolítás</string>
     <string name="dashboard_edit_reset_tiles">Csempék visszaállítása</string>
-    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
-    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
+    <string name="dashboard_edit_summary">Koppintson egy csempére a kijelöléshez, húzza az átrendezéshez</string>
+    <string name="dashboard_edit_summary_keyboard">Jelöljön ki egy csempét, majd a mozgatáshoz nyomja meg a Ctrl + nyílbillentyűket</string>
     <string name="dashboard_edit_title">Irányítópult szerkesztése</string>
 
     <!-- Explore Hub page -->
@@ -231,7 +231,7 @@
     <string name="hardware_cluster_governor_headline">Vezérlő</string>
     <string name="hardware_cpu_usage_category">CPU-használat</string>
     <string name="hardware_core_headline">Mag <xliff:g example="3" id="number_of_core">%d</xliff:g></string>
-    <string name="hardware_core_offline">Offline</string>
+    <string name="hardware_core_offline">Kikapcsolva</string>
     <string name="hardware_core_frequency"><xliff:g example="1800" id="frequency">%d</xliff:g> MHz</string>
     <string name="hardware_gpu_category">GPU</string>
     <string name="hardware_gpu_vendor_headline">Gyártó</string>
@@ -295,8 +295,8 @@
 
     <!-- Sensors page -->
     <string name="sensor_a11y_view_details">Részletek megtekintése</string>
-    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
-    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
+    <string name="sensor_a11y_hinge_at">Zsanér szöge: <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">Várakozás a zsanér szögére</string>
     <string name="sensor_accelerometer_headline">Gyorsulásmérő</string>
     <string name="sensor_gyroscope_headline">Giroszkóp</string>
     <string name="sensor_magnetic_field_headline">Mágneses mező</string>
@@ -308,7 +308,7 @@
     <string name="sensor_gravity_headline">Gravitáció</string>
     <string name="sensor_linear_acceleration_headline">Lineáris gyorsulás</string>
     <string name="sensor_step_counter_headline">Lépésszámláló</string>
-    <string name="sensor_hinge_angle_headline">Hinge angle</string>
+    <string name="sensor_hinge_angle_headline">Zsanér szöge</string>
     <string name="sensor_readings_headline">Értékek</string>
     <string name="sensor_vendor_headline">Gyártó</string>
     <string name="sensor_type_headline">Típus</string>
@@ -490,9 +490,9 @@
     <string name="settings_general_feedback_level_expressive">Kifejező</string>
     <string name="settings_general_units_category">Mértékegységek</string>
     <string name="settings_general_temperature_headline">Hőmérséklet</string>
-    <string name="settings_general_temperature_celsius">Celsius</string>
-    <string name="settings_general_temperature_fahrenheit">Fahrenheit</string>
-    <string name="settings_general_temperature_kelvin">Kelvin</string>
+    <string name="settings_general_temperature_celsius">Celsius-skála</string>
+    <string name="settings_general_temperature_fahrenheit">Fahrenheit-skála</string>
+    <string name="settings_general_temperature_kelvin">Kelvin-skála</string>
 
     <!-- Appearance Settings -->
     <string name="settings_appearance_dark_mode_headline">Sötét mód</string>
