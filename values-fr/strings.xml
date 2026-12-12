@@ -103,7 +103,9 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Sélectionné, position %1$d sur %2$d</string>
     <string name="dashboard_edit_a11y_undo">Annuler</string>
     <string name="dashboard_edit_remove">Supprimer</string>
+    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
     <string name="dashboard_edit_reset_tiles">Réinitialiser les blocs</string>
+    <string name="dashboard_edit_reset_title">Default layout</string>
     <string name="dashboard_edit_summary">Appuyez sur un bloc pour le sélectionner, faites-le glisser pour le déplacer</string>
     <string name="dashboard_edit_summary_keyboard">Sélectionnez un bloc, puis appuyez sur Ctrl + les touches fléchées pour le déplacer</string>
     <string name="dashboard_edit_title">Modifier le Dashboard</string>
@@ -495,6 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
+    <string name="settings_appearance_colors_category">Colors</string>
+    <string name="settings_appearance_style_category">Style</string>
     <string name="settings_appearance_dark_mode_headline">Mode sombre</string>
     <string name="settings_appearance_dark_mode_off">Désactiver</string>
     <string name="settings_appearance_dark_mode_on">Activer</string>
@@ -503,8 +507,13 @@
     <string name="settings_appearance_dynamic_colors_description">Utiliser les couleurs fournies par le système</string>
     <string name="settings_appearance_pure_black_headline">Noir pur en mode sombre</string>
     <string name="settings_appearance_pure_black_description">Remplacer l\'arrière-plan du mode sombre par du noir pur</string>
+    <string name="settings_appearance_blur_headline">Use blur</string>
+    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
+    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
     <string name="settings_appearance_system_fonts_headline">Utiliser les polices du système</string>
     <string name="settings_appearance_system_fonts_description">Utiliser les polices fournies par votre appareil</string>
+    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
+    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Partage de données</string>
