@@ -103,9 +103,9 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Sélectionné, position %1$d sur %2$d</string>
     <string name="dashboard_edit_a11y_undo">Annuler</string>
     <string name="dashboard_edit_remove">Supprimer</string>
-    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
+    <string name="dashboard_edit_reset_summary">Restaurer les blocs et l\'ordre d\'origine</string>
     <string name="dashboard_edit_reset_tiles">Réinitialiser les blocs</string>
-    <string name="dashboard_edit_reset_title">Default layout</string>
+    <string name="dashboard_edit_reset_title">Disposition par défaut</string>
     <string name="dashboard_edit_summary">Appuyez sur un bloc pour le sélectionner, faites-le glisser pour le déplacer</string>
     <string name="dashboard_edit_summary_keyboard">Sélectionnez un bloc, puis appuyez sur Ctrl + les touches fléchées pour le déplacer</string>
     <string name="dashboard_edit_title">Modifier le Dashboard</string>
@@ -470,7 +470,7 @@
     <string name="settings_general_entry_headline">Général</string>
     <string name="settings_general_entry_description">Sécurité, presse-papier, haptique et unités</string>
     <string name="settings_appearance_entry_headline">Apparence</string>
-    <string name="settings_appearance_entry_description">Mode sombre et couleurs</string>
+    <string name="settings_appearance_entry_description">Couleurs, style et effets</string>
     <string name="settings_data_privacy_entry_headline">Données et confidentialité</string>
     <string name="settings_data_privacy_entry_description">Partage de données optionnel, contrôle des données</string>
     <string name="settings_shizuku_entry_headline">Shizuku</string>
@@ -497,7 +497,7 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
-    <string name="settings_appearance_colors_category">Colors</string>
+    <string name="settings_appearance_colors_category">Couleurs</string>
     <string name="settings_appearance_style_category">Style</string>
     <string name="settings_appearance_dark_mode_headline">Mode sombre</string>
     <string name="settings_appearance_dark_mode_off">Désactiver</string>
@@ -507,13 +507,13 @@
     <string name="settings_appearance_dynamic_colors_description">Utiliser les couleurs fournies par le système</string>
     <string name="settings_appearance_pure_black_headline">Noir pur en mode sombre</string>
     <string name="settings_appearance_pure_black_description">Remplacer l\'arrière-plan du mode sombre par du noir pur</string>
-    <string name="settings_appearance_blur_headline">Use blur</string>
-    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
-    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
+    <string name="settings_appearance_blur_headline">Utiliser les effets de flou</string>
+    <string name="settings_appearance_blur_description">Flouter ce qui apparaît derrière les barres et les panneaux</string>
+    <string name="settings_appearance_blur_unavailable">Désactivé par le système</string>
     <string name="settings_appearance_system_fonts_headline">Utiliser les polices du système</string>
     <string name="settings_appearance_system_fonts_description">Utiliser les polices fournies par votre appareil</string>
-    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
-    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
+    <string name="settings_appearance_seasonal_effects_headline">Afficher les effets saisonniers</string>
+    <string name="settings_appearance_seasonal_effects_description">Afficher des effets comme la neige pendant les fêtes</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Partage de données</string>
