@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" tools:ignore="MissingTranslation">
     <!-- Generic strings -->
-    <string name="generic_a11y_go_back">Go back</string>
-    <string name="generic_a11y_more_options">More options</string>
+    <string name="generic_a11y_go_back">Zurück</string>
+    <string name="generic_a11y_more_options">Mehr Optionen</string>
     <string name="generic_a11y_drag_handle">Drag handle</string>
-    <string name="generic_a11y_expanded">Expanded</string>
-    <string name="generic_a11y_collapsed">Collapsed</string>
-    <string name="generic_a11y_close_menu">Close menu</string>
-    <string name="generic_a11y_show_actions">Show actions</string>
+    <string name="generic_a11y_expanded">Erweitert</string>
+    <string name="generic_a11y_collapsed">Zusammen geklappt</string>
+    <string name="generic_a11y_close_menu">Menü schliessen</string>
+    <string name="generic_a11y_show_actions">Aktionen anzeigen</string>
     <string name="generic_unknown">Unbekannt</string>
     <string name="generic_enabled">Aktiviert</string>
     <string name="generic_disabled">Deaktiviert</string>
@@ -20,10 +20,10 @@
     <string name="generic_allow">Akzeptieren</string>
     <string name="generic_deny">Ablehnen</string>
     <string name="generic_copied_to_clipboard">In Zwischenablage kopiert</string>
-    <string name="generic_copy">Copy</string>
-    <string name="generic_copy_value">Copy value</string>
-    <string name="generic_share">Share</string>
-    <string name="generic_more_details">More details</string>
+    <string name="generic_copy">Kopieren</string>
+    <string name="generic_copy_value">Wert kopieren</string>
+    <string name="generic_share">Teilen</string>
+    <string name="generic_more_details">Mehr Details</string>
     <!-- IEC size units (1024-based). SI sizes use ICU's MeasureFormat instead. -->
     <string name="generic_iec_bytes"><xliff:g id="size" example="36">%s</xliff:g> B</string>
     <string name="generic_iec_kilobytes"><xliff:g id="size" example="36">%s</xliff:g> KB</string>
@@ -39,11 +39,11 @@
     <string name="generic_pb_per_second"><xliff:g id="speed" example="36">%s</xliff:g> PB/s</string>
 
     <!-- Telemetry consent -->
-    <string name="telemetry_consent_title">Data sharing</string>
-    <string name="telemetry_consent_first_use_body">Inware can share usage analytics and crash reports to help improve the app. Nothing is shared unless you choose to, and you can change this anytime in Settings.</string>
-    <string name="telemetry_consent_upgrade_body">Starting with version 7.1.0, Inware lets you control usage analytics and crash reporting separately. Nothing is shared unless you choose to, and you can change this anytime in Settings.</string>
-    <string name="telemetry_consent_first_use_policy_message">Read the [Privacy Policy](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) for details.</string>
-    <string name="telemetry_consent_upgrade_policy_message">The [Privacy Policy](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) has been updated to reflect these changes.</string>
+    <string name="telemetry_consent_title">Datenaustausch</string>
+    <string name="telemetry_consent_first_use_body">Inware kann Nutzeranalysen und Absturzberichte teilen um die App zu verbessern. Es wird nichts geteilt ohne deine Zustimmung. Du kannst es jederzeit in den Einstellungen ändern.</string>
+    <string name="telemetry_consent_upgrade_body">Startend mit Version 7.1.0 lässt dich Inware deine Nutzer Analytiken und Absturzberichte separat kontrollieren. Es wird nichts geteilt ohne deine Zustimmung und kannst es jederzeit in den Einstellungen ändern.</string>
+    <string name="telemetry_consent_first_use_policy_message">Lies die [Datenschutzrichtlinien](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) für Details.</string>
+    <string name="telemetry_consent_upgrade_policy_message">Die [Datenschutzrichtlinien](<xliff:g id="link" example="https://example.com">%1$s</xliff:g>) Wurden Aktualisiert, um die Änderungen zu reflektieren.</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
     <string name="telemetry_usage_analytics_headline">@string/settings_data_privacy_usage_analytics_headline</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
@@ -52,20 +52,20 @@
     <string name="telemetry_crash_reports_headline">@string/settings_data_privacy_crash_reports_headline</string>
     <!-- Defaults to the Settings string and may be translated independently. -->
     <string name="telemetry_crash_reports_description">@string/settings_data_privacy_crash_reports_description</string>
-    <string name="telemetry_consent_customize">Customize</string>
-    <string name="telemetry_consent_customize_summary">Usage analytics and crash reports</string>
-    <string name="telemetry_consent_decline_all">Decline all</string>
-    <string name="telemetry_consent_allow_all">Allow all</string>
-    <string name="telemetry_consent_save_choices">Save choices</string>
+    <string name="telemetry_consent_customize">Anpassen</string>
+    <string name="telemetry_consent_customize_summary">Nutzeranalysen und Absturzberichte</string>
+    <string name="telemetry_consent_decline_all">Alle Ablehnen</string>
+    <string name="telemetry_consent_allow_all">Alle aktzeptieren</string>
+    <string name="telemetry_consent_save_choices">Einstellungen speichern</string>
 
     <!-- Permissions -->
     <string name="permission_required_heading">Berechtigung erforderlich</string>
     <string name="permission_open_settings_label">In den Einstellungen aktivieren</string>
 
     <!-- Incomplete install -->
-    <string name="incomplete_install_title">Inware can\'t start</string>
-    <string name="incomplete_install_message">Some required files are missing. Reinstall Inware from Google Play to restore them.</string>
-    <string name="incomplete_install_action">Open Google Play</string>
+    <string name="incomplete_install_title">Inware kann nicht starten</string>
+    <string name="incomplete_install_message">Einige Dateien fehlen. Installiere Inware von dem Google Play Store neu, um sie zu ersetzen.</string>
+    <string name="incomplete_install_action">Öffne Google Play Store</string>
 
     <!-- Top level page titles -->
     <string name="dashboard_page">Dashboard</string>
@@ -73,42 +73,42 @@
     <string name="settings_page">Einstellungen</string>
 
     <!-- Dashboard tiles -->
-    <string name="dashboard_a11y_next_page">Next page</string>
-    <string name="dashboard_a11y_previous_page">Previous page</string>
-    <string name="connectivity_network_tile_a11y_download">Download speed</string>
-    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
-    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <string name="dashboard_a11y_next_page">Nächste Seite</string>
+    <string name="dashboard_a11y_previous_page">Vorherige Seite</string>
+    <string name="connectivity_network_tile_a11y_download">Download Geschwindigkeit</string>
+    <string name="connectivity_network_tile_a11y_upload">Upload Geschwindigkeit</string>
+    <string name="battery_temperature_tile_a11y_throttling">Thermische Drosselung: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
     <plurals name="hardware_cpu_cores_tile_a11y_summary">
-        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
-        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> Kern, Höchste Frequenz<xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> Kerne, Höchste Frequenz <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
     </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Gerätemodell</string>
     <string name="hardware_cpu_tile_title">CPU-Auslastung</string>
     <string name="memory_ram_tile_title">RAM-Auslastung</string>
     <string name="memory_storage_tile_title">Gerätespeicher</string>
-    <string name="connectivity_network_tile_title">Network</string>
-    <string name="battery_temperature_tile_title">Temperature</string>
-    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
+    <string name="connectivity_network_tile_title">Netzwerk</string>
+    <string name="battery_temperature_tile_title">Temperatur</string>
+    <string name="hardware_cpu_cores_tile_title">CPU Kerne</string>
 
     <!-- Dashboard editing -->
-    <string name="dashboard_edit_a11y_add_tile">Add to dashboard</string>
-    <string name="dashboard_edit_a11y_done">Done</string>
-    <string name="dashboard_edit_a11y_move_down">Move down</string>
-    <string name="dashboard_edit_a11y_move_left">Move left</string>
-    <string name="dashboard_edit_a11y_move_right">Move right</string>
-    <string name="dashboard_edit_a11y_move_up">Move up</string>
-    <string name="dashboard_edit_a11y_tile_added">Added to dashboard</string>
-    <string name="dashboard_edit_a11y_tile_position">Position %1$d of %2$d</string>
-    <string name="dashboard_edit_a11y_tile_position_selected">Selected, position %1$d of %2$d</string>
-    <string name="dashboard_edit_a11y_undo">Undo</string>
-    <string name="dashboard_edit_remove">Remove</string>
-    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
-    <string name="dashboard_edit_reset_tiles">Reset tiles</string>
-    <string name="dashboard_edit_reset_title">Default layout</string>
-    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
-    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
-    <string name="dashboard_edit_title">Edit dashboard</string>
+    <string name="dashboard_edit_a11y_add_tile">Füge zum dashboard hinzu</string>
+    <string name="dashboard_edit_a11y_done">Fertig</string>
+    <string name="dashboard_edit_a11y_move_down">Nach unten bewegen</string>
+    <string name="dashboard_edit_a11y_move_left">Nach links bewegen</string>
+    <string name="dashboard_edit_a11y_move_right">Nach rechts bewegen</string>
+    <string name="dashboard_edit_a11y_move_up">Nach oben bewegen</string>
+    <string name="dashboard_edit_a11y_tile_added">zum dashboard hinzugefügt</string>
+    <string name="dashboard_edit_a11y_tile_position">Position %1$d von %2$d</string>
+    <string name="dashboard_edit_a11y_tile_position_selected">Markierte Position %1$d von %2$d</string>
+    <string name="dashboard_edit_a11y_undo">Zurück</string>
+    <string name="dashboard_edit_remove">Entfernen</string>
+    <string name="dashboard_edit_reset_summary">Kehre zur Originalen Kacheln und Anordnung zurück</string>
+    <string name="dashboard_edit_reset_tiles">Kacheln zurückstetzen</string>
+    <string name="dashboard_edit_reset_title">Standard Anordnung</string>
+    <string name="dashboard_edit_summary">Tippe eine Kachel an, um es zu Markieren. Ziehen um es umordnenen</string>
+    <string name="dashboard_edit_summary_keyboard">Wähle eine Kachel, drücke STRG + Pfeiltasten um es zu bewegen</string>
+    <string name="dashboard_edit_title">Dashboard bearbeiten</string>
 
     <!-- Explore Hub page -->
     <string name="system_page">System</string>
@@ -152,14 +152,14 @@
     <string name="system_build_tags_headline">Build tags</string>
     <string name="system_build_fingerprint_headline">Fingerabdruck</string>
     <string name="system_build_type_headline">Build-Typ</string>
-    <string name="system_bootloader_version_headline">Bootloader version</string>
+    <string name="system_bootloader_version_headline">Bootloader Version</string>
     <string name="system_up_time_headline">Betriebszeit</string>
-    <string name="system_boot_count_headline">Boot count</string>
+    <string name="system_boot_count_headline">Neustart Anzahl</string>
     <string name="system_usb_debugging_headline">USB-Debugging</string>
     <string name="system_selinux_headline">SELinux</string>
     <string name="system_selinux_enforcing">Erzwungen</string>
     <string name="system_selinux_permissive">Erlaubt</string>
-    <string name="system_advanced_protection_headline">Advanced Protection</string>
+    <string name="system_advanced_protection_headline">Erweiterte Sicherheit</string>
     <string name="system_extra_category">Extra</string>
     <string name="system_treble_headline">Treble</string>
     <string name="system_seamless_updates_headline">Nahtlose Updates</string>
@@ -174,18 +174,18 @@
     <string name="device_model_headline">Modell</string>
     <string name="device_product_name_headline">Produkt</string>
     <string name="device_sku_headline">SKU</string>
-    <string name="device_type_headline">Device type</string>
-    <string name="device_type_phone">Phone</string>
+    <string name="device_type_headline">Gerätetyp</string>
+    <string name="device_type_phone">Handy</string>
     <string name="device_type_tablet">Tablet</string>
-    <string name="device_type_foldable">Foldable</string>
+    <string name="device_type_foldable">Faltbar</string>
     <string name="device_type_computer">Computer</string>
     <string name="device_type_television">TV</string>
-    <string name="device_type_watch">Watch</string>
-    <string name="device_type_automotive">Car</string>
+    <string name="device_type_watch">Uhr</string>
+    <string name="device_type_automotive">Fahrzeug</string>
     <string name="device_display_type_built_in">Display</string>
-    <string name="device_display_type_inner">Inner display</string>
-    <string name="device_display_type_outer">Outer display</string>
-    <string name="device_display_type_external">External display</string>
+    <string name="device_display_type_inner">Inneres Display</string>
+    <string name="device_display_type_outer">Äusseres Display</string>
+    <string name="device_display_type_external">Externes Display</string>
     <string name="device_display_numbered"><xliff:g id="display" example="Outer display">%1$s</xliff:g> #<xliff:g id="number" example="1">%2$d</xliff:g></string>
     <string name="device_display_name_headline">Name</string>
     <string name="device_display_resolution_headline">Auflösung</string>
@@ -200,7 +200,7 @@
     <string name="device_display_default_orientation_landscape">Querformat</string>
     <string name="device_display_supports_hdr_headline">HDR</string>
     <string name="device_display_hdr_supported_with_ratio">Unterstützt (<xliff:g id="ratio" example="2.5x">%s</xliff:g>)</string>
-    <string name="device_display_hdr_formats_headline">HDR formats</string>
+    <string name="device_display_hdr_formats_headline">HDR Formate</string>
     <string name="device_display_supported_refresh_rates_headline">Unterstützte Bildwiederholraten (Hz)</string>
     <string name="device_display_adaptive_refresh_rate_headline">Adaptive Bildwiederholrate</string>
     <string name="device_security_category">Sicherheitschip</string>
@@ -213,24 +213,24 @@
     <string name="device_file_based_encryption_headline">Dateibasierte Verschlüsselung</string>
     <string name="device_hardware_keystore_headline">Hardware-backed keystore</string>
     <string name="device_strongbox_headline">StrongBox</string>
-    <string name="device_camera_privacy_switch_headline">Camera privacy switch</string>
-    <string name="device_microphone_privacy_switch_headline">Microphone privacy switch</string>
+    <string name="device_camera_privacy_switch_headline">Kamera Privatsphären Schalter</string>
+    <string name="device_microphone_privacy_switch_headline">Mikrofon Privatsphären Schalter</string>
     <string name="device_privacy_switch_software">Software</string>
     <string name="device_privacy_switch_hardware">Hardware</string>
-    <string name="device_privacy_switch_software_and_hardware">Software and hardware</string>
-    <string name="device_npu_headline">Neural processing unit</string>
+    <string name="device_privacy_switch_software_and_hardware">Software and Hardware</string>
+    <string name="device_npu_headline">Neural Processing Unit</string>
 
     <!-- Hardware page -->
     <string name="hardware_cpu_category">CPU</string>
     <string name="hardware_cpu_hardware_headline">Hardware</string>
     <string name="hardware_supported_abis_headline">Unterstützte ABIs</string>
     <string name="hardware_cores_headline">Kerne</string>
-    <string name="hardware_clusters_headline">Cluster</string>
+    <string name="hardware_clusters_headline">Gruppe</string>
     <string name="hardware_cpu_usage_headline">Auslastung</string>
-    <string name="hardware_cluster_category">Cluster #<xliff:g id="number_of_cluster" example="1">%d</xliff:g></string>
+    <string name="hardware_cluster_category">Gruppe #<xliff:g id="number_of_cluster" example="1">%d</xliff:g></string>
     <string name="hardware_cluster_minimum_frequency_headline">Minimale Frequenz</string>
     <string name="hardware_cluster_maximum_frequency_headline">Maximale Frequenz</string>
-    <string name="hardware_cluster_governor_headline">Governor</string>
+    <string name="hardware_cluster_governor_headline">Regler</string>
     <string name="hardware_cpu_usage_category">CPU-Auslastung</string>
     <string name="hardware_core_headline">Kern <xliff:g id="number_of_core" example="3">%d</xliff:g></string>
     <string name="hardware_core_offline">Offline</string>
@@ -238,8 +238,8 @@
     <string name="hardware_gpu_category">GPU</string>
     <string name="hardware_gpu_vendor_headline">Hersteller</string>
     <string name="hardware_gpu_renderer_headline">Renderer</string>
-    <string name="hardware_gpu_gl_version_headline">OpenGL ES version</string>
-    <string name="hardware_gpu_vulkan_version_headline">Vulkan version</string>
+    <string name="hardware_gpu_gl_version_headline">OpenGL ES Version</string>
+    <string name="hardware_gpu_vulkan_version_headline">Vulkan Version</string>
 
     <!-- Memory page -->
     <string name="memory_ram_category">Arbeitsspeicher (RAM)</string>
@@ -258,45 +258,45 @@
     <string name="memory_storage_usage_headline">Auslastung</string>
 
     <!-- Camera page -->
-    <string name="camera_a11y_view_features">View features</string>
+    <string name="camera_a11y_view_features">Funktionen ansehen</string>
     <string name="camera_accuracy_note">Einige Geräte geben möglicherweise ungenaue Spezifikationen zurück. [Mehr erfahren](<xliff:g id="link" example="https://example.com">%s</xliff:g>)</string>
     <string name="camera_lens_front">Vordere Kamera</string>
     <string name="camera_lens_back">Hintere Kamera</string>
     <string name="camera_lens_external">Externe Kamera</string>
     <string name="camera_lens_numbered"><xliff:g id="lens" example="Back camera">%1$s</xliff:g> #<xliff:g id="number" example="1">%2$d</xliff:g></string>
-    <string name="camera_device_type_headline">Device type</string>
-    <string name="camera_device_type_built_in">Built-in</string>
-    <string name="camera_device_type_external">External</string>
-    <string name="camera_device_type_virtual">Virtual</string>
+    <string name="camera_device_type_headline">Gerätetyp</string>
+    <string name="camera_device_type_built_in">Eingebaut</string>
+    <string name="camera_device_type_external">Extern</string>
+    <string name="camera_device_type_virtual">Virtuell</string>
     <string name="camera_megapixels_headline">Megapixel</string>
     <string name="camera_megapixels_value"><xliff:g example="16" id="number_of_megapixel">%d</xliff:g> Mpx</string>
     <string name="camera_megapixels_decimal_value"><xliff:g example="12.6" id="megapixels">%1$.1f</xliff:g> Mpx</string>
-    <string name="camera_sensor_size_headline">Sensor size</string>
+    <string name="camera_sensor_size_headline">Sensor Grösse</string>
     <string name="camera_sensor_size_value"><xliff:g example="8.0" id="width">%1$.1f</xliff:g> x <xliff:g example="6.0" id="height">%2$.1f</xliff:g> mm</string>
-    <string name="camera_focal_length_headline">Focal length</string>
-    <string name="camera_equivalent_focal_length_headline">Equivalent focal length (35 mm)</string>
+    <string name="camera_focal_length_headline">Brennweite</string>
+    <string name="camera_equivalent_focal_length_headline">Vergleichbare Brennweite (35 mm)</string>
     <string name="camera_focal_length_value"><xliff:g example="2.71" id="millimeters">%1$s</xliff:g> mm</string>
-    <string name="camera_focal_length_with_equivalent_value"><xliff:g example="5.28" id="millimeters">%1$s</xliff:g> mm (<xliff:g example="23" id="equivalent_millimeters">%2$d</xliff:g> mm equivalent)</string>
-    <string name="camera_field_of_view_headline">Field of view</string>
+    <string name="camera_focal_length_with_equivalent_value"><xliff:g example="5.28" id="millimeters">%1$s</xliff:g> mm (<xliff:g example="23" id="equivalent_millimeters">%2$d</xliff:g> mm Vergleichbar)</string>
+    <string name="camera_field_of_view_headline">Blickwinkel</string>
     <string name="camera_field_of_view_value"><xliff:g example="84" id="degrees">%1$d</xliff:g>°</string>
     <string name="camera_available_apertures_headline">Verfügbare Blenden</string>
-    <string name="camera_hardware_level_headline">Hardware level</string>
+    <string name="camera_hardware_level_headline">Auf Hardware Ebene</string>
     <string name="camera_hardware_level_legacy">Legacy</string>
-    <string name="camera_hardware_level_limited">Limited</string>
-    <string name="camera_hardware_level_full">Full</string>
+    <string name="camera_hardware_level_limited">Limitiert</string>
+    <string name="camera_hardware_level_full">Voll</string>
     <string name="camera_hardware_level_3">Level 3</string>
-    <string name="camera_hardware_level_external">External</string>
-    <string name="camera_hdr_formats_headline">HDR formats</string>
-    <string name="camera_autofocus_headline">Autofocus</string>
+    <string name="camera_hardware_level_external">Extern</string>
+    <string name="camera_hdr_formats_headline">HDR Formate</string>
+    <string name="camera_autofocus_headline">Autofokus</string>
     <string name="camera_ois_headline">Optische Bildstabilisierung (OIS)</string>
     <string name="camera_eis_headline">Elektronische Bildstabilisierung (EIS)</string>
     <string name="camera_flash_headline">Blitzlicht</string>
-    <string name="camera_low_light_boost_headline">Low light boost</string>
-    <string name="camera_raw_capture_headline">RAW capture</string>
-    <string name="camera_features_headline">Features</string>
+    <string name="camera_low_light_boost_headline">Lowlight  Boost</string>
+    <string name="camera_raw_capture_headline">RAW Aufnahme</string>
+    <string name="camera_features_headline">Funktionen</string>
 
     <!-- Sensors page -->
-    <string name="sensor_a11y_view_details">View details</string>
+    <string name="sensor_a11y_view_details">Details ansehen</string>
     <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
     <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
     <string name="sensor_accelerometer_headline">Beschleunigung</string>
@@ -321,7 +321,7 @@
     <string name="sensor_version_headline">Version</string>
 
     <!-- Connectivity page -->
-    <string name="connectivity_a11y_view_paired_devices">View paired devices</string>
+    <string name="connectivity_a11y_view_paired_devices">Zusammengeängte Geräte anzeigen</string>
     <string name="connectivity_network_category">Netzwerk</string>
     <string name="connectivity_type_headline">Netzwerktyp</string>
     <string name="connectivity_type_cellular">Mobilfunk</string>
@@ -331,20 +331,20 @@
     <string name="connectivity_download_speed_headline">Download-Geschwindigkeit</string>
     <string name="connectivity_upload_speed_headline">Upload-Geschwindigkeit</string>
     <string name="connectivity_vpn_headline">VPN</string>
-    <string name="connectivity_vpn_connected">Connected</string>
-    <string name="connectivity_vpn_disconnected">Disconnected</string>
-    <string name="connectivity_metered_headline">Network usage</string>
-    <string name="connectivity_metered">Metered</string>
-    <string name="connectivity_unmetered">Unmetered</string>
-    <string name="connectivity_captive_portal_headline">Network sign-in</string>
-    <string name="connectivity_captive_portal_sign_in_required">Sign in required</string>
-    <string name="connectivity_captive_portal_not_required">Not required</string>
-    <string name="connectivity_restricted_network_headline">Restricted network</string>
+    <string name="connectivity_vpn_connected">Verbunden</string>
+    <string name="connectivity_vpn_disconnected">Getrennt</string>
+    <string name="connectivity_metered_headline">Netzwerk Nutzung</string>
+    <string name="connectivity_metered">Getaktet</string>
+    <string name="connectivity_unmetered">Ungetaktet</string>
+    <string name="connectivity_captive_portal_headline">Netzwerk Anmelden</string>
+    <string name="connectivity_captive_portal_sign_in_required">Anmeldung benötigt</string>
+    <string name="connectivity_captive_portal_not_required">Nicht benötigt</string>
+    <string name="connectivity_restricted_network_headline">Begrenztes Netzwerk</string>
     <string name="connectivity_wifi_category">WLAN</string>
     <string name="connectivity_ssid_headline">SSID</string>
     <string name="connectivity_ssid_hidden_value">Versteckte SSID</string>
-    <string name="connectivity_wifi_security_headline">Security</string>
-    <string name="connectivity_wifi_security_none">None</string>
+    <string name="connectivity_wifi_security_headline">Sicherheit</string>
+    <string name="connectivity_wifi_security_none">keine</string>
     <string name="connectivity_wifi_security_wpa3_enterprise_192_bit">WPA3-Enterprise 192-bit</string>
     <string name="connectivity_frequency_headline">Frequenz</string>
     <string name="connectivity_signal_strength_headline">Signalstärke</string>
@@ -363,24 +363,24 @@
     <string name="connectivity_dhcp_lease_time_headline">DHCP Gültigkeitsdauer</string>
     <string name="connectivity_lease_time_more_than_a_week">Länger als eine Woche: <xliff:g id="seconds">%d</xliff:g> Sekunden</string>
     <string name="connectivity_location_permission_explainer">Ohne Berechtigung für genauen Standort kann die aktuelle WLAN-SSID nicht angezeigt werden.</string>
-    <string name="connectivity_mobile_network_category">Mobile network</string>
-    <string name="connectivity_carrier_headline">Carrier</string>
-    <string name="connectivity_carrier_no_sim">No SIM</string>
-    <string name="connectivity_carrier_sim_locked">SIM is locked</string>
-    <string name="connectivity_carrier_sim_unusable">Unusable SIM</string>
-    <string name="connectivity_carrier_sim_invalid">Invalid card</string>
-    <string name="connectivity_mobile_network_type_headline">Mobile data network type</string>
-    <string name="connectivity_sim_support_headline">SIM support</string>
-    <string name="connectivity_sim_support_single_sim">Single SIM</string>
+    <string name="connectivity_mobile_network_category">Mobiles Netzwerk</string>
+    <string name="connectivity_carrier_headline">Anbieter</string>
+    <string name="connectivity_carrier_no_sim">Keine SIM</string>
+    <string name="connectivity_carrier_sim_locked">SIM ist Gesperrt</string>
+    <string name="connectivity_carrier_sim_unusable">Nicht nutzbare SIM</string>
+    <string name="connectivity_carrier_sim_invalid">Ungültige Karte</string>
+    <string name="connectivity_mobile_network_type_headline">Mobiledaten Netzwerk typ</string>
+    <string name="connectivity_sim_support_headline">SIM Support</string>
+    <string name="connectivity_sim_support_single_sim">Einzelne SIM</string>
     <string name="connectivity_sim_support_esim">eSIM</string>
-    <string name="connectivity_sim_support_dual_sim">Dual SIM</string>
-    <string name="connectivity_sim_support_dual_sim_and_esim">Dual SIM &amp; eSIM</string>
+    <string name="connectivity_sim_support_dual_sim">Doppelte SIM</string>
+    <string name="connectivity_sim_support_dual_sim_and_esim">Doppelte SIM &amp; eSIM</string>
     <string name="connectivity_sim_support_dual_sim_and_dual_esim">Dual SIM &amp; dual eSIM</string>
     <string name="connectivity_bluetooth_category">Bluetooth</string>
     <string name="connectivity_bluetooth_name_headline">Name</string>
     <string name="connectivity_bluetooth_status_headline">Status</string>
     <string name="connectivity_bluetooth_low_energy_headline">Bluetooth Low Energy</string>
-    <string name="connectivity_bluetooth_paired_devices_headline">Paired devices</string>
+    <string name="connectivity_bluetooth_paired_devices_headline">Verbundene Geräte</string>
     <string name="connectivity_bluetooth_mac_address_headline">MAC-Adresse</string>
     <string name="connectivity_bluetooth_turn_on_bluetooth">Bluetooth einschalten</string>
     <string name="connectivity_bluetooth_status_enabled">Aktiviert</string>
@@ -390,14 +390,14 @@
     <string name="connectivity_bluetooth_permission_explainer">Ohne Berechtigung für Geräte in der Nähe kann die App keine Details anzeigen.</string>
     <string name="connectivity_features_category">Funktionen</string>
     <string name="connectivity_thread_network_headline">Thread-Netzwerk</string>
-    <string name="connectivity_ble_channel_sounding_headline">Bluetooth Channel Sounding</string>
+    <string name="connectivity_ble_channel_sounding_headline">Bluetooth Kanal Ton</string>
     <string name="connectivity_uwb_headline">Ultra-wideband</string>
 
     <!-- Battery page -->
-    <string name="battery_condition_category">Condition</string>
-    <string name="battery_charge_category">Charge</string>
-    <string name="battery_thermal_category">Thermal</string>
-    <string name="battery_visualize">Visualize</string>
+    <string name="battery_condition_category">Zustand</string>
+    <string name="battery_charge_category">Landen</string>
+    <string name="battery_thermal_category">Thermik</string>
+    <string name="battery_visualize">Visualisieren</string>
     <string name="battery_health_headline">Zustand</string>
     <string name="battery_status_headline">Status</string>
     <string name="battery_level_headline">Level</string>
@@ -416,7 +416,7 @@
     <string name="battery_thermal_throttling_shutdown">Abschaltung</string>
     <string name="battery_technology_headline">Technologie</string>
     <string name="battery_cycle_count_headline">Ladezyklen</string>
-    <string name="battery_capacity_headline">Capacity</string>
+    <string name="battery_capacity_headline">Kapazität</string>
     <string name="battery_health_with_capacity"><xliff:g id="health" example="Good">%1$s</xliff:g> (<xliff:g id="capacity" example="98%">%2$s</xliff:g>)</string>
     <string name="battery_current_display_value"><xliff:g id="current" example="304">%1$d</xliff:g> mA</string>
     <string name="battery_capacity_display_value"><xliff:g id="capacity" example="4890">%1$d</xliff:g> mAh</string>
@@ -427,9 +427,9 @@
     <string name="battery_status_charging">Lädt auf</string>
     <string name="battery_status_discharging">Entlädt</string>
     <string name="battery_status_full">Voll</string>
-    <string name="battery_level_full_by">Full by <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
-    <string name="battery_level_done_charging">Done charging</string>
-    <string name="battery_level_done_charging_by">Done charging by <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
+    <string name="battery_level_full_by">Voll in <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
+    <string name="battery_level_done_charging">Fertig geladen</string>
+    <string name="battery_level_done_charging_by">Fertig geladen in <xliff:g id="time" example="5:30 PM">%1$s</xliff:g></string>
     <string name="battery_health_good">Gut</string>
     <string name="battery_health_overheated">Überhitzt</string>
     <string name="battery_health_dead">Tot</string>
@@ -444,7 +444,7 @@
     <string name="battery_source_wireless">Kabellos</string>
 
     <!-- Media DRM page -->
-    <string name="media_drm_algorithms_headline">Algorithmen</string>
+    <string name="media_drm_algorithms_headline">Algorythmen</string>
     <string name="media_drm_device_unique_id_headline">Eindeutige Geräte-ID</string>
     <string name="media_drm_system_id_headline">System ID</string>
     <string name="media_drm_vendor_headline">Anbieter</string>
@@ -452,18 +452,18 @@
     <string name="media_drm_security_level_headline">Sicherheitslevel</string>
     <string name="media_drm_hdcp_level_headline">HDCP level</string>
     <string name="media_drm_max_hdcp_level_headline">Maximum HDCP level</string>
-    <string name="media_drm_hdcp_none">None</string>
-    <string name="media_drm_hdcp_no_digital_output">No digital output</string>
+    <string name="media_drm_hdcp_none">keine</string>
+    <string name="media_drm_hdcp_no_digital_output">Kein digitaler Ausgang</string>
 
     <!-- Search -->
-    <string name="search_a11y_clear">Clear search</string>
-    <string name="search_a11y_field">Search</string>
-    <string name="search_a11y_results_available">Results below</string>
-    <string name="search_action">Search</string>
-    <string name="search_prompt">Search Inware</string>
-    <string name="search_empty_hint">Search by name or category</string>
-    <string name="search_no_results">No results found</string>
-    <string name="search_shortcut">Search</string>
+    <string name="search_a11y_clear">Suche bereinigen</string>
+    <string name="search_a11y_field">Suchen</string>
+    <string name="search_a11y_results_available">Ergebnise aufgeführt</string>
+    <string name="search_action">Suchen</string>
+    <string name="search_prompt">Suche in Inware</string>
+    <string name="search_empty_hint">Suche mit Name oder Kategorie</string>
+    <string name="search_no_results">Kein Resultat gefunden</string>
+    <string name="search_shortcut">Suchen</string>
     <string name="search_result_breadcrumb"><xliff:g id="page" example="System">%1$s</xliff:g> &gt; <xliff:g id="category" example="Android">%2$s</xliff:g></string>
 
     <!-- Settings Hub page -->
@@ -472,9 +472,9 @@
     <string name="settings_appearance_entry_headline">Darstellung</string>
     <string name="settings_appearance_entry_description">Dunkelmodus und Farben</string>
     <string name="settings_data_privacy_entry_headline">Data &amp; privacy</string>
-    <string name="settings_data_privacy_entry_description">Optional data sharing and data controls</string>
+    <string name="settings_data_privacy_entry_description">Optionale Datenfreigabe und Datenkontrolle</string>
     <string name="settings_shizuku_entry_headline">Shizuku</string>
-    <string name="settings_shizuku_entry_description">Status and access</string>
+    <string name="settings_shizuku_entry_description">Status and Zugang</string>
     <string name="settings_about_entry_headline">Über</string>
 
     <!-- General Settings -->
@@ -497,8 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
-    <string name="settings_appearance_colors_category">Colors</string>
-    <string name="settings_appearance_style_category">Style</string>
+    <string name="settings_appearance_colors_category">Farben</string>
+    <string name="settings_appearance_style_category">Stil</string>
     <string name="settings_appearance_dark_mode_headline">Dunkelmodus</string>
     <string name="settings_appearance_dark_mode_off">Aus</string>
     <string name="settings_appearance_dark_mode_on">Ein</string>
@@ -507,68 +507,68 @@
     <string name="settings_appearance_dynamic_colors_description">Verwende vom System bereitgestellte Farben</string>
     <string name="settings_appearance_pure_black_headline">Verwende reines Schwarz im Dunkelmodus</string>
     <string name="settings_appearance_pure_black_description">Ersetze den Dunkelmodus-Hintergrund mit reinem Schwarz.</string>
-    <string name="settings_appearance_blur_headline">Use blur</string>
+    <string name="settings_appearance_blur_headline">Benutze Unschärfe</string>
     <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
-    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
+    <string name="settings_appearance_blur_unavailable">Ausgeschalten von dem System</string>
     <string name="settings_appearance_system_fonts_headline">Verwende Systemschriftarten</string>
     <string name="settings_appearance_system_fonts_description">Verwende vom System bereitgestellte Schriftarten</string>
-    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
-    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
+    <string name="settings_appearance_seasonal_effects_headline">Zeige Jahreszeitliche Effekte</string>
+    <string name="settings_appearance_seasonal_effects_description">Zeigt zB. Schnee während den Feiertagen an</string>
 
     <!-- Data and Privacy Settings -->
-    <string name="settings_data_privacy_optional_data_category">Data sharing</string>
-    <string name="settings_data_privacy_usage_analytics_headline">Usage analytics</string>
-    <string name="settings_data_privacy_usage_analytics_description">Used to guide improvements to Inware\'s features and performance</string>
-    <string name="settings_data_privacy_crash_reports_headline">Send crash reports</string>
-    <string name="settings_data_privacy_crash_reports_description">Used to identify, investigate, and fix crashes more effectively</string>
-    <string name="settings_data_privacy_reset_app_identity">Reset app identity</string>
-    <string name="settings_data_privacy_reset_app_identity_failed">Couldn\'t reset app identity. Try again.</string>
-    <string name="settings_data_privacy_consent_save_failed">Couldn\'t save your choice. Try again.</string>
+    <string name="settings_data_privacy_optional_data_category">Datenaustausch</string>
+    <string name="settings_data_privacy_usage_analytics_headline">Nutzungsanalyse</string>
+    <string name="settings_data_privacy_usage_analytics_description">Wird als Leitfaden für Verbesserungen der Funktionen und Leistung von Inware verwendet</string>
+    <string name="settings_data_privacy_crash_reports_headline">Absturzberichte</string>
+    <string name="settings_data_privacy_crash_reports_description"> Wird zur besseren Indentifikation und zur besseren Untersuchung zum beheben von Abstürzungen benutzt</string>
+    <string name="settings_data_privacy_reset_app_identity">Setze App Identität zurück</string>
+    <string name="settings_data_privacy_reset_app_identity_failed">App Identität konnte nicht zurückgesetzt werden. Versuche es erneut.</string>
+    <string name="settings_data_privacy_consent_save_failed">Konnten deine Auswahl nicht speichern. Versuche es erneut.</string>
 
     <!-- Shizuku Settings -->
-    <string name="settings_shizuku_switch_title">Use Shizuku</string>
+    <string name="settings_shizuku_switch_title">Benutze Shizuku</string>
     <string name="settings_shizuku_status_category">Status</string>
     <string name="settings_shizuku_service_headline">Service</string>
-    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, running</string>
-    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, not running</string>
-    <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> needs an update</string>
-    <string name="settings_shizuku_service_inware_needs_update">Inware needs an update</string>
-    <string name="settings_shizuku_service_not_installed">Not installed</string>
-    <string name="settings_shizuku_access_headline">Access</string>
-    <string name="settings_shizuku_access_allowed">Allowed</string>
+    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, läuft</string>
+    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, läuft nicht</string>
+    <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> braucht ein Update</string>
+    <string name="settings_shizuku_service_inware_needs_update">Inware benötigt ein Update</string>
+    <string name="settings_shizuku_service_not_installed">Nicht installiert</string>
+    <string name="settings_shizuku_access_headline">Zugang</string>
+    <string name="settings_shizuku_access_allowed">Erlaubt</string>
     <string name="settings_shizuku_access_not_allowed">Not allowed</string>
-    <string name="settings_shizuku_access_blocked">Blocked, allow Inware from Shizuku or Porter</string>
-    <string name="settings_shizuku_running_as_headline">Running as</string>
+    <string name="settings_shizuku_access_blocked">Blockiert, Berechtige Inware aus Shizuku oder Porter</string>
+    <string name="settings_shizuku_running_as_headline">Läuft als</string>
     <string name="settings_shizuku_running_as_uid">UID <xliff:g id="uid" example="2000">%1$d</xliff:g></string>
     <string name="settings_shizuku_open_app">Open <xliff:g id="app" example="Shizuku">%1$s</xliff:g></string>
 
     <!-- Live stats Settings -->
     <string name="live_stats_a11y_add">Add stat</string>
-    <string name="live_stats_a11y_remove">Remove <xliff:g id="stat" example="CPU usage">%1$s</xliff:g></string>
-    <string name="live_stats_title">Live stats</string>
-    <string name="live_stats_summary">Notification and stats</string>
-    <string name="live_stats_switch_title">Use Live stats</string>
-    <string name="live_stats_note_wide_stats">Some stats need more room, so they only fit next to one other stat</string>
+    <string name="live_stats_a11y_remove">Entfernen <xliff:g id="stat" example="CPU usage">%1$s</xliff:g></string>
+    <string name="live_stats_title">Live Statistik</string>
+    <string name="live_stats_summary">Benachrichtigungen und Statistik</string>
+    <string name="live_stats_switch_title">Benutze Live Statistik</string>
+    <string name="live_stats_note_wide_stats">Einige Statistiken brauchen mehr Platz und können nur nebeneinander platziert werden.</string>
     <string name="live_stats_stat_ram_used">RAM used</string>
     <string name="live_stats_stat_ram_usage">RAM usage</string>
-    <string name="live_stats_notifications_off_title">Notifications are off</string>
-    <string name="live_stats_notifications_off_body">Live stats needs notifications to show your stats</string>
-    <string name="live_stats_restricted_title">Battery use is restricted</string>
-    <string name="live_stats_restricted_body">Live stats can\'t run while battery use for Inware is set to Restricted</string>
-    <string name="live_stats_restricted_action">Open battery settings</string>
-    <string name="live_stats_channel_description">Shows the stats you pick in Live stats</string>
+    <string name="live_stats_notifications_off_title">Benachrichtigungen sind aus</string>
+    <string name="live_stats_notifications_off_body">Live Statistiken benötigen Banachrichtigungs Rechte um deine Statistik anzuzeigen.</string>
+    <string name="live_stats_restricted_title">Batterie nutzung ist limitiert</string>
+    <string name="live_stats_restricted_body">Live Statistiken können nicht ausgeführt werden, während Inware auf Begrenzt getellt ist.</string>
+    <string name="live_stats_restricted_action">Öffne Batterie Einstellungen</string>
+    <string name="live_stats_channel_description">Zeige Statistiken an die du in Live Statistiken ausgewählt hast</string>
     <!-- Short labels drawn under each value in the notification. Keep them as short as possible. -->
-    <string name="live_stats_label_battery_level">Battery</string>
-    <string name="live_stats_label_battery_temperature">Temp</string>
-    <string name="live_stats_label_battery_voltage">Voltage</string>
-    <string name="live_stats_label_battery_current">Current</string>
-    <string name="live_stats_label_battery_power">Power</string>
+    <string name="live_stats_label_battery_level">Batterie</string>
+    <string name="live_stats_label_battery_temperature">Temperatur</string>
+    <string name="live_stats_label_battery_voltage">Spannung</string>
+    <string name="live_stats_label_battery_current">Strom</string>
+    <string name="live_stats_label_battery_power">Leistung</string>
     <string name="live_stats_label_cpu_usage">CPU</string>
-    <string name="live_stats_label_ram_used">RAM used</string>
+    <string name="live_stats_label_ram_used">genutzter RAM</string>
     <string name="live_stats_label_ram_usage">RAM</string>
     <string name="live_stats_label_download_speed">Download</string>
     <string name="live_stats_label_upload_speed">Upload</string>
-    <string name="live_stats_label_thermal_status">Throttling</string>
+    <string name="live_stats_label_thermal_status">Drosselung</string>
     <string name="live_stats_unit_volts">V</string>
     <string name="live_stats_unit_milliamps">mA</string>
     <string name="live_stats_unit_watts">W</string>
