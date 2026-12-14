@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" tools:ignore="MissingTranslation">
     <!-- Generic strings -->
-    <string name="generic_a11y_go_back">zurück</string>
+    <string name="generic_a11y_go_back">Zurück</string>
     <string name="generic_a11y_more_options">Mehr Optionen</string>
-    <string name="generic_a11y_drag_handle">drag handle</string>
+    <string name="generic_a11y_drag_handle">Drag handle</string>
     <string name="generic_a11y_expanded">Erweitert</string>
     <string name="generic_a11y_collapsed">Zusammen geklappt</string>
     <string name="generic_a11y_close_menu">Menü schliessen</string>
@@ -157,7 +157,7 @@
     <string name="system_boot_count_headline">Neustart Anzahl</string>
     <string name="system_usb_debugging_headline">USB-Debugging</string>
     <string name="system_selinux_headline">SELinux</string>
-    <string name="system_selinux_enforcing">Erzwingen</string>
+    <string name="system_selinux_enforcing">Erzwungen</string>
     <string name="system_selinux_permissive">Erlaubt</string>
     <string name="system_advanced_protection_headline">Erweiterte Sicherheit</string>
     <string name="system_extra_category">Extra</string>
