@@ -103,11 +103,11 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Seleccionado, posición %1$d de %2$d</string>
     <string name="dashboard_edit_a11y_undo">Deshacer</string>
     <string name="dashboard_edit_remove">Quitar</string>
-    <string name="dashboard_edit_reset_summary">Reinicia la organización del panel a la configuración incial</string>
+    <string name="dashboard_edit_reset_summary">Reinicia la organización del panel a la configuración inicial</string>
     <string name="dashboard_edit_reset_tiles">Reiniciar recuadros</string>
     <string name="dashboard_edit_reset_title">Diseño por defecto</string>
     <string name="dashboard_edit_summary">Toca un recuadro para seleccionarlo y arrástralo para moverlo</string>
-    <string name="dashboard_edit_summary_keyboard">Selecciona un recuadro y presiona Ctrl + teclas de flecha para moverlo</string>
+    <string name="dashboard_edit_summary_keyboard">Para mover un recuadro, selecciónalo y usa Ctrl + teclas de flecha</string>
     <string name="dashboard_edit_title">Editar panel</string>
 
     <!-- Explore Hub page -->
