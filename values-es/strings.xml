@@ -585,7 +585,7 @@
     <string name="settings_about_button_email">Email</string>
     <string name="settings_about_thanks_to_category">Gracias a</string>
     <string name="settings_about_translate_title">Ayuda a traducir Inware</string>
-    <string name="settings_about_translate_summary">¡Únete al proyecto comunitario para ayudar a traducir nuevas características!.</string>
+    <string name="settings_about_translate_summary">¡Únete al proyecto comunitario para ayudar a traducir nuevas características!</string>
     <string name="settings_about_translate_action">Abrir proyecto</string>
     <string name="settings_developer_options_warning_title">¿Activar opciones para desarrolladores?</string>
     <string name="settings_developer_options_warning_message">Las opciones para desarrolladores contienen ajustes avanzados que puden afectar a la estabilidad y al rendimiento de la app.\n\nSolo activar si entiendes los riesgos.</string>
