@@ -519,7 +519,7 @@
     <string name="settings_data_privacy_optional_data_category">Envío de datos</string>
     <string name="settings_data_privacy_usage_analytics_headline">Estadísticas de uso</string>
     <string name="settings_data_privacy_usage_analytics_description">Usado para mejorar las mejoras, características y rendimiento de Inware</string>
-    <string name="settings_data_privacy_crash_reports_headline">Enviar informes de erroes</string>
+    <string name="settings_data_privacy_crash_reports_headline">Enviar informes de errores</string>
     <string name="settings_data_privacy_crash_reports_description">Usado para identificar, investigar y arreglar crasheos con mayor eficiencia</string>
     <string name="settings_data_privacy_reset_app_identity">Reiniciar la identidad de la app</string>
     <string name="settings_data_privacy_reset_app_identity_failed">No se pudo reiniciar la identidad de la app. Inténtalo de nuevo.</string>
