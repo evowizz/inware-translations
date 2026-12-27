@@ -306,7 +306,7 @@
     <string name="sensor_proximity_headline">Proximidad</string>
     <string name="sensor_light_headline">Luz ambiental</string>
     <string name="sensor_ambient_temperature_headline">Temperatura ambiente</string>
-    <string name="sensor_relative_humidity_headline">Humedad relatica</string>
+    <string name="sensor_relative_humidity_headline">Humedad relativa</string>
     <string name="sensor_gravity_headline">Gravedad</string>
     <string name="sensor_linear_acceleration_headline">Aceleración lineal</string>
     <string name="sensor_step_counter_headline">Contador de pasos</string>
