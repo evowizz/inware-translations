@@ -3,30 +3,27 @@ name: Notify Translators
 on:
   push:
     branches: [main]
+    paths: ['values/strings.xml']
+
+permissions:
+  contents: read
 
 jobs:
   notify:
-    # Only notify translators if commit message contains "notify"
+    # Translators are only notified when the commit message says "notify".
     if: contains(github.event.head_commit.message, 'notify')
 
     runs-on: ubuntu-latest
     timeout-minutes: 3
-    env:
-      TERM: dumb
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-
       - name: Notify Telegram
-        run: python .github/notify_telegram.py
+        run: python3 .github/notify_telegram.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

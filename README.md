@@ -4,7 +4,7 @@ This repository is dedicated to the translation of the [Inware Android app](http
 
 ## Repository Structure
 
-The repository is split into folders — one per language. These are named *values-X*, where *X* represents an [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, *values-de* represents the German language. Each folder houses a `strings.xml` file. Legacy copies are stored separately under `legacy/values-X/strings.xml` and mirror the same directory names.
+The repository is split into folders, one per language. These are named *values-X*, where *X* represents an [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, *values-de* represents the German language. A region is added when a language differs between countries, for example *values-pt-rBR* for Portuguese (Brazil), or *values-zh-rCN* and *values-zh-rTW* for Simplified and Traditional Chinese. Each folder houses a `strings.xml` file, and *values* holds the English source.
 
 ### 2025 Update
 
@@ -12,55 +12,60 @@ As of Inware 7, all strings have been rewritten for clarity and consistency with
 
 ## Contributing
 
-The *strings.xml* files house the copy displayed in Inware. They comprise an entry for each bit of text. For example:
+The *strings.xml* files house the copy displayed in Inware. They comprise an entry for each bit of text. The `string` tags themselves must not be edited, only the text between them. For example, translating a string into Polish:
 
-```xml
-<string name="allow">Allow</string>
+```diff
+- <string name="generic_allow">Allow</string>
++ <string name="generic_allow">Zezwól</string>
 ```
 
-The `string` tags themselves must not be edited. To translate the above into Polish, you would use the folowing:
+Every language file lists all of Inware's strings. Strings that are not translated yet are in English: replace the English text with your translation, and leave everything else as it is.
 
-```xml
-<string name="allow">Zezwól</string>
+### Placeholders and nested tags
+
+Some strings contain nested tags and/or placeholders. Placeholders (like `%s`, `%d` or `%1$s`) and `xliff:g` tags must not be edited, only the text outside the tags. For example, in Polish:
+
+```diff
+- <string name="hardware_cluster_category">Cluster #<xliff:g example="1" id="cluster_number">%d</xliff:g></string>
++ <string name="hardware_cluster_category">Klaster #<xliff:g example="1" id="cluster_number">%d</xliff:g></string>
 ```
 
-Some strings contain nested tags and/or placeholders:
+Numbered placeholders, like `%1$s` and `%2$d`, can be moved around when your language needs a different word order, as long as each one is kept.
+
+### Special characters
+
+Some characters need to be written differently in *strings.xml*:
+
+- An apostrophe is written `\'`, for example `L\'application`.
+- A double quote is written `\"`.
+- An ampersand is written `&amp;`, and a `<` is written `&lt;`.
+
+### Plurals
+
+Some strings change with a number, like "1 core" and "8 cores". They are written as `plurals`, with one `item` for each form:
 
 ```xml
-<string name="cluster_number">Cluster #<xliff:g example="1" id="number_of_cluster">%d</xliff:g></string>
+<plurals name="hardware_cpu_cores_tile_a11y_summary">
+    <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+    <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+</plurals>
 ```
 
-Placeholders (`%s` or `%d`) and `xliff:g` tags must not be edited. To translate the above into Polish, you would use the following:
+Each language has its own forms, so your translation can have different items than English. Use the quantities your language needs (`zero`, `one`, `two`, `few`, `many` and `other`), as listed in the [Unicode plural rules](https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html). The `other` item is always required. Keep the number placeholder in every item: in some languages, the `one` form is also used for numbers like 21 or 31.
 
-```xml
-<string name="cluster_number">Klaster #<xliff:g example="1" id="number_of_cluster">%d</xliff:g></string>
-```
+### Adding a language
 
-As such, a string of characters is translatable if preceded by `>` and suceeded by `<` or `<\`.
+If no folder exists for your target language yet, create one following the naming convention described in "[Repository Structure](#repository-structure)", copy [*values*/*strings.xml*](https://github.com/evowizz/inware-translations/blob/main/values/strings.xml) into it and translate its strings. Files must be saved as UTF-8.
 
-If a directory exists for your target language, edit the *strings.xml* file inside. Otherwise, create a directory following the naming convention described in “[Repository Structure](#repository-structure).” Inside, create a _strings.xml_ and use the following template:
+### Submitting your translation
 
-```xml
-<?xml version="1.0"?>
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- Add content here. -->
-</resources>
-```
+You are also welcome to correct existing translations. To do so, find the appropriate `string` tag in the localized *strings.xml* file and edit its content.
 
-Localized _strings.xml_ files should only contain translated copy. Find all source strings in [_values_/_strings.xml_](https://github.com/evowizz/inware-translations/blob/main/values/strings.xml), copy those you plan on translating into the localized _strings.xml_ file, and edit them. For example:
+To submit a contribution for review, create a pull request. Each pull request is checked automatically for broken tags, duplicate or unknown strings, changed placeholders and plurals, and files not saved as UTF-8. Problems are shown on the exact line in the pull request.
 
-```xml
-<?xml version="1.0"?>
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="os">System operacyjny</string>
-    <string name="android_version">Wersja Androida</string>
-    <string name="language">Język</string>
-</resources>
-```
+New strings may be added while your pull request is open. When that happens, update your branch by merging *main* into it, for example with the "Update branch" button on the pull request. Please don't copy the new strings into your file by hand, as it causes conflicts.
 
-Although this isn’t required, maintaing the order of the `string` tags from the source file will help other translators.
-
-You are also welcome to correct existing translations. To do so, find the appropriate `string` tag in the localized _strings.xml_ file and edit its content. To submit a contribution for review, create a pull request. Thanks for your help!
+Thanks for your help!
 
 ## License
 

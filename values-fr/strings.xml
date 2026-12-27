@@ -75,11 +75,21 @@
     <!-- Dashboard tiles -->
     <string name="dashboard_a11y_next_page">Page suivante</string>
     <string name="dashboard_a11y_previous_page">Page précédente</string>
+    <string name="connectivity_network_tile_a11y_download">Débit descendant</string>
+    <string name="connectivity_network_tile_a11y_upload">Débit montant</string>
+    <string name="battery_temperature_tile_a11y_throttling">Limitation thermique : <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <plurals name="hardware_cpu_cores_tile_a11y_summary">
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> cœur, fréquence la plus élevée <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cœurs, fréquence la plus élevée <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+    </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Modèle de l\'appareil</string>
     <string name="hardware_cpu_tile_title">Utilisation CPU</string>
     <string name="memory_ram_tile_title">Mémoire vive</string>
     <string name="memory_storage_tile_title">Stockage interne</string>
+    <string name="connectivity_network_tile_title">Réseau</string>
+    <string name="battery_temperature_tile_title">Température</string>
+    <string name="hardware_cpu_cores_tile_title">Cœurs CPU</string>
 
     <!-- Dashboard editing -->
     <string name="dashboard_edit_a11y_add_tile">Ajouter au Dashboard</string>
@@ -93,7 +103,11 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Sélectionné, position %1$d sur %2$d</string>
     <string name="dashboard_edit_a11y_undo">Annuler</string>
     <string name="dashboard_edit_remove">Supprimer</string>
+    <string name="dashboard_edit_reset_summary">Restaurer les blocs et l\'ordre d\'origine</string>
     <string name="dashboard_edit_reset_tiles">Réinitialiser les blocs</string>
+    <string name="dashboard_edit_reset_title">Disposition par défaut</string>
+    <string name="dashboard_edit_summary">Appuyez sur un bloc pour le sélectionner, faites-le glisser pour le déplacer</string>
+    <string name="dashboard_edit_summary_keyboard">Sélectionnez un bloc, puis appuyez sur Ctrl + les touches fléchées pour le déplacer</string>
     <string name="dashboard_edit_title">Modifier le Dashboard</string>
 
     <!-- Explore Hub page -->
@@ -283,6 +297,8 @@
 
     <!-- Sensors page -->
     <string name="sensor_a11y_view_details">Afficher les détails</string>
+    <string name="sensor_a11y_hinge_at">Charnière à <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">En attente de l\'angle de la charnière</string>
     <string name="sensor_accelerometer_headline">Accéléromètre</string>
     <string name="sensor_gyroscope_headline">Gyroscope</string>
     <string name="sensor_magnetic_field_headline">Champ magnétique</string>
@@ -294,6 +310,7 @@
     <string name="sensor_gravity_headline">Gravité</string>
     <string name="sensor_linear_acceleration_headline">Accélération linéaire</string>
     <string name="sensor_step_counter_headline">Compteur de pas</string>
+    <string name="sensor_hinge_angle_headline">Angle de la charnière</string>
     <string name="sensor_readings_headline">Mesures</string>
     <string name="sensor_vendor_headline">Fournisseur</string>
     <string name="sensor_type_headline">Type</string>
@@ -453,7 +470,7 @@
     <string name="settings_general_entry_headline">Général</string>
     <string name="settings_general_entry_description">Sécurité, presse-papier, haptique et unités</string>
     <string name="settings_appearance_entry_headline">Apparence</string>
-    <string name="settings_appearance_entry_description">Mode sombre et couleurs</string>
+    <string name="settings_appearance_entry_description">Couleurs, style et effets</string>
     <string name="settings_data_privacy_entry_headline">Données et confidentialité</string>
     <string name="settings_data_privacy_entry_description">Partage de données optionnel, contrôle des données</string>
     <string name="settings_shizuku_entry_headline">Shizuku</string>
@@ -480,6 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
+    <string name="settings_appearance_colors_category">Couleurs</string>
+    <string name="settings_appearance_style_category">Style</string>
     <string name="settings_appearance_dark_mode_headline">Mode sombre</string>
     <string name="settings_appearance_dark_mode_off">Désactiver</string>
     <string name="settings_appearance_dark_mode_on">Activer</string>
@@ -488,8 +507,13 @@
     <string name="settings_appearance_dynamic_colors_description">Utiliser les couleurs fournies par le système</string>
     <string name="settings_appearance_pure_black_headline">Noir pur en mode sombre</string>
     <string name="settings_appearance_pure_black_description">Remplacer l\'arrière-plan du mode sombre par du noir pur</string>
+    <string name="settings_appearance_blur_headline">Utiliser les effets de flou</string>
+    <string name="settings_appearance_blur_description">Flouter ce qui apparaît derrière les barres et les panneaux</string>
+    <string name="settings_appearance_blur_unavailable">Désactivé par le système</string>
     <string name="settings_appearance_system_fonts_headline">Utiliser les polices du système</string>
     <string name="settings_appearance_system_fonts_description">Utiliser les polices fournies par votre appareil</string>
+    <string name="settings_appearance_seasonal_effects_headline">Afficher les effets saisonniers</string>
+    <string name="settings_appearance_seasonal_effects_description">Afficher des effets comme la neige pendant les fêtes</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Partage de données</string>
