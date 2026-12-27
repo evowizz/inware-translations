@@ -480,7 +480,7 @@
     <!-- General Settings -->
     <string name="settings_general_security_category">Seguridad</string>
     <string name="settings_general_block_screen_capture_headline">Bloquear capturas de pantalla</string>
-    <string name="settings_general_block_screen_capture_description">Evita realizar capturas del contenido de la app</string>
+    <string name="settings_general_block_screen_capture_description">Evita capturas de pantalla del contenido de la app</string>
     <string name="settings_general_hide_3rd_party_overlays_headline">Ocultar superposiciones de terceros</string>
     <string name="settings_general_hide_3rd_party_overlays_description">Ocultar las superposiciones de apps que no sean del sistema</string>
     <string name="settings_general_interactive_haptics_category">Vibraciones interactivas</string>
