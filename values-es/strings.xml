@@ -530,7 +530,7 @@
     <string name="settings_shizuku_status_category">Estado</string>
     <string name="settings_shizuku_service_headline">Servicio</string>
     <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, ejecutándose</string>
-    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, no se está ejecutando</string>
+    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> no se está ejecutando</string>
     <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> necesita una actualización</string>
     <string name="settings_shizuku_service_inware_needs_update">Inware necesita una actualización</string>
     <string name="settings_shizuku_service_not_installed">No instalada</string>
