@@ -297,8 +297,8 @@
 
     <!-- Sensors page -->
     <string name="sensor_a11y_view_details">Ver detalles</string>
-    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
-    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
+    <string name="sensor_a11y_hinge_at">Bisagra a <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">Esperando al ángulo de la bisagra</string>
     <string name="sensor_accelerometer_headline">Acelerómetro</string>
     <string name="sensor_gyroscope_headline">Giroscopio</string>
     <string name="sensor_magnetic_field_headline">Campo magnético</string>
@@ -310,7 +310,7 @@
     <string name="sensor_gravity_headline">Gravedad</string>
     <string name="sensor_linear_acceleration_headline">Aceleración lineal</string>
     <string name="sensor_step_counter_headline">Contador de pasos</string>
-    <string name="sensor_hinge_angle_headline">Hinge angle</string>
+    <string name="sensor_hinge_angle_headline">Ángulo de la bisagra</string>
     <string name="sensor_readings_headline">Lecturas</string>
     <string name="sensor_vendor_headline">Proveedor</string>
     <string name="sensor_type_headline">Tipo</string>
