@@ -529,7 +529,7 @@
     <string name="settings_shizuku_switch_title">Usar Shizuku</string>
     <string name="settings_shizuku_status_category">Estado</string>
     <string name="settings_shizuku_service_headline">Servicio</string>
-    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, ejecutándose</string>
+    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> se está ejecutando</string>
     <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> no se está ejecutando</string>
     <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> necesita una actualización</string>
     <string name="settings_shizuku_service_inware_needs_update">Inware necesita una actualización</string>
@@ -548,7 +548,7 @@
     <string name="live_stats_title">Estadísticas en vivo</string>
     <string name="live_stats_summary">Muestra estadísticas de tu dispositivo en una notificación</string>
     <string name="live_stats_switch_title">Usar Estadísticas en vivo</string>
-    <string name="live_stats_note_wide_stats">Algunas estadísticas necesitan más espacio, así que solo caben al lado de otra estadística</string>
+    <string name="live_stats_note_wide_stats">Algunas estadísticas necesitan más espacio, así que solo caben al lado de otro hueco</string>
     <string name="live_stats_stat_ram_used">RAM en uso</string>
     <string name="live_stats_stat_ram_usage">Uso de RAM</string>
     <string name="live_stats_notifications_off_title">Las notificaciones están bloqueadas</string>
