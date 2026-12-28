@@ -75,21 +75,21 @@
     <!-- Dashboard tiles -->
     <string name="dashboard_a11y_next_page">Siguiente</string>
     <string name="dashboard_a11y_previous_page">Anterior</string>
-    <string name="connectivity_network_tile_a11y_download">Download speed</string>
-    <string name="connectivity_network_tile_a11y_upload">Upload speed</string>
-    <string name="battery_temperature_tile_a11y_throttling">Thermal throttling: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
+    <string name="connectivity_network_tile_a11y_download">Velocidad de descarga</string>
+    <string name="connectivity_network_tile_a11y_upload">Velocidad de subida</string>
+    <string name="battery_temperature_tile_a11y_throttling">Throttling térmico: <xliff:g id="status" example="Moderate">%1$s</xliff:g></string>
     <plurals name="hardware_cpu_cores_tile_a11y_summary">
-        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> core, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
-        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> cores, highest frequency <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="one"><xliff:g example="1" id="core_count">%1$d</xliff:g> núcleo, frecuencia máxima <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g example="8" id="core_count">%1$d</xliff:g> núecleos, frecuencia máxima <xliff:g example="2850 MHz" id="frequency">%2$s</xliff:g></item>
     </plurals>
     <string name="system_android_version_tile_title">Android</string>
     <string name="device_model_tile_title">Modelo del dispositivo</string>
     <string name="hardware_cpu_tile_title">Uso de CPU</string>
     <string name="memory_ram_tile_title">Uso de memoria</string>
     <string name="memory_storage_tile_title">Almacenamiento interno</string>
-    <string name="connectivity_network_tile_title">Network</string>
-    <string name="battery_temperature_tile_title">Temperature</string>
-    <string name="hardware_cpu_cores_tile_title">CPU Cores</string>
+    <string name="connectivity_network_tile_title">Red</string>
+    <string name="battery_temperature_tile_title">Temperatura</string>
+    <string name="hardware_cpu_cores_tile_title">Núcleos de CPU</string>
 
     <!-- Dashboard editing -->
     <string name="dashboard_edit_a11y_add_tile">Añadir al panel</string>
@@ -103,11 +103,11 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Seleccionado, posición %1$d de %2$d</string>
     <string name="dashboard_edit_a11y_undo">Deshacer</string>
     <string name="dashboard_edit_remove">Quitar</string>
-    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
+    <string name="dashboard_edit_reset_summary">Reinicia la organización del panel a la configuración inicial</string>
     <string name="dashboard_edit_reset_tiles">Reiniciar recuadros</string>
-    <string name="dashboard_edit_reset_title">Default layout</string>
-    <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
-    <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
+    <string name="dashboard_edit_reset_title">Diseño por defecto</string>
+    <string name="dashboard_edit_summary">Toca un recuadro para seleccionarlo y arrástralo para moverlo</string>
+    <string name="dashboard_edit_summary_keyboard">Para mover un recuadro, selecciónalo y usa Ctrl + teclas de flecha</string>
     <string name="dashboard_edit_title">Editar panel</string>
 
     <!-- Explore Hub page -->
@@ -297,8 +297,8 @@
 
     <!-- Sensors page -->
     <string name="sensor_a11y_view_details">Ver detalles</string>
-    <string name="sensor_a11y_hinge_at">Hinge at <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
-    <string name="sensor_a11y_hinge_waiting">Waiting for the hinge angle</string>
+    <string name="sensor_a11y_hinge_at">Bisagra a <xliff:g example="90 degrees" id="angle">%1$s</xliff:g></string>
+    <string name="sensor_a11y_hinge_waiting">Esperando al ángulo de la bisagra</string>
     <string name="sensor_accelerometer_headline">Acelerómetro</string>
     <string name="sensor_gyroscope_headline">Giroscopio</string>
     <string name="sensor_magnetic_field_headline">Campo magnético</string>
@@ -306,11 +306,11 @@
     <string name="sensor_proximity_headline">Proximidad</string>
     <string name="sensor_light_headline">Luz ambiental</string>
     <string name="sensor_ambient_temperature_headline">Temperatura ambiente</string>
-    <string name="sensor_relative_humidity_headline">Humedad relatica</string>
+    <string name="sensor_relative_humidity_headline">Humedad relativa</string>
     <string name="sensor_gravity_headline">Gravedad</string>
     <string name="sensor_linear_acceleration_headline">Aceleración lineal</string>
     <string name="sensor_step_counter_headline">Contador de pasos</string>
-    <string name="sensor_hinge_angle_headline">Hinge angle</string>
+    <string name="sensor_hinge_angle_headline">Ángulo de la bisagra</string>
     <string name="sensor_readings_headline">Lecturas</string>
     <string name="sensor_vendor_headline">Proveedor</string>
     <string name="sensor_type_headline">Tipo</string>
@@ -480,7 +480,7 @@
     <!-- General Settings -->
     <string name="settings_general_security_category">Seguridad</string>
     <string name="settings_general_block_screen_capture_headline">Bloquear capturas de pantalla</string>
-    <string name="settings_general_block_screen_capture_description">Evita realizar capturas del contenido de la app</string>
+    <string name="settings_general_block_screen_capture_description">Evita capturas de pantalla del contenido de la app</string>
     <string name="settings_general_hide_3rd_party_overlays_headline">Ocultar superposiciones de terceros</string>
     <string name="settings_general_hide_3rd_party_overlays_description">Ocultar las superposiciones de apps que no sean del sistema</string>
     <string name="settings_general_interactive_haptics_category">Vibraciones interactivas</string>
@@ -497,8 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
-    <string name="settings_appearance_colors_category">Colors</string>
-    <string name="settings_appearance_style_category">Style</string>
+    <string name="settings_appearance_colors_category">Colores</string>
+    <string name="settings_appearance_style_category">Estilo</string>
     <string name="settings_appearance_dark_mode_headline">Modo oscuro</string>
     <string name="settings_appearance_dark_mode_off">Apagado</string>
     <string name="settings_appearance_dark_mode_on">Encendido</string>
@@ -507,20 +507,20 @@
     <string name="settings_appearance_dynamic_colors_description">Usar los colores de acento aportados por el sistema</string>
     <string name="settings_appearance_pure_black_headline">Fondo negro puro</string>
     <string name="settings_appearance_pure_black_description">Reemplaza el fondo del modo oscuro por uno completamente negro</string>
-    <string name="settings_appearance_blur_headline">Use blur</string>
-    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
-    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
+    <string name="settings_appearance_blur_headline">Usar efectos de desenfoque</string>
+    <string name="settings_appearance_blur_description">Desenfoca el contenido tras barras y paneles</string>
+    <string name="settings_appearance_blur_unavailable">Desactivado por el sistema</string>
     <string name="settings_appearance_system_fonts_headline">Usar fuentes del sistema</string>
     <string name="settings_appearance_system_fonts_description">Usar fuentes aportadas por el sistema</string>
-    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
-    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
+    <string name="settings_appearance_seasonal_effects_headline">Mostrar efectos de temporada</string>
+    <string name="settings_appearance_seasonal_effects_description">Mostrar efectos tales como nieve durante festividades</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Envío de datos</string>
     <string name="settings_data_privacy_usage_analytics_headline">Estadísticas de uso</string>
     <string name="settings_data_privacy_usage_analytics_description">Usado para mejorar las mejoras, características y rendimiento de Inware</string>
-    <string name="settings_data_privacy_crash_reports_headline">Enviar informes de erroes</string>
-    <string name="settings_data_privacy_crash_reports_description">Usado para identificar, investigar y arreglar crasheos con mayor eficiencia</string>
+    <string name="settings_data_privacy_crash_reports_headline">Enviar informes de errores</string>
+    <string name="settings_data_privacy_crash_reports_description">Usado para identificar, investigar y arreglar bloqueos con mayor eficiencia</string>
     <string name="settings_data_privacy_reset_app_identity">Reiniciar la identidad de la app</string>
     <string name="settings_data_privacy_reset_app_identity_failed">No se pudo reiniciar la identidad de la app. Inténtalo de nuevo.</string>
     <string name="settings_data_privacy_consent_save_failed">No se pudo guardar tu elección. Inténtalo de nuevo.</string>
@@ -529,8 +529,8 @@
     <string name="settings_shizuku_switch_title">Usar Shizuku</string>
     <string name="settings_shizuku_status_category">Estado</string>
     <string name="settings_shizuku_service_headline">Servicio</string>
-    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, ejecutándose</string>
-    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g>, no se está ejecutando</string>
+    <string name="settings_shizuku_service_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> se está ejecutando</string>
+    <string name="settings_shizuku_service_not_running"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> no se está ejecutando</string>
     <string name="settings_shizuku_service_needs_update"><xliff:g id="app" example="Shizuku">%1$s</xliff:g> necesita una actualización</string>
     <string name="settings_shizuku_service_inware_needs_update">Inware necesita una actualización</string>
     <string name="settings_shizuku_service_not_installed">No instalada</string>
@@ -548,7 +548,7 @@
     <string name="live_stats_title">Estadísticas en vivo</string>
     <string name="live_stats_summary">Muestra estadísticas de tu dispositivo en una notificación</string>
     <string name="live_stats_switch_title">Usar Estadísticas en vivo</string>
-    <string name="live_stats_note_wide_stats">Algunas estadísticas necesitan más espacio, así que solo caben al lado de otra estadística</string>
+    <string name="live_stats_note_wide_stats">Algunas estadísticas necesitan más espacio, así que solo caben al lado de otro hueco</string>
     <string name="live_stats_stat_ram_used">RAM en uso</string>
     <string name="live_stats_stat_ram_usage">Uso de RAM</string>
     <string name="live_stats_notifications_off_title">Las notificaciones están bloqueadas</string>
@@ -585,7 +585,7 @@
     <string name="settings_about_button_email">Email</string>
     <string name="settings_about_thanks_to_category">Gracias a</string>
     <string name="settings_about_translate_title">Ayuda a traducir Inware</string>
-    <string name="settings_about_translate_summary">¡Únete al proyecto comunitario para ayudar a traducir nuevas características!.</string>
+    <string name="settings_about_translate_summary">¡Únete al proyecto comunitario para ayudar a traducir nuevas características!</string>
     <string name="settings_about_translate_action">Abrir proyecto</string>
     <string name="settings_developer_options_warning_title">¿Activar opciones para desarrolladores?</string>
     <string name="settings_developer_options_warning_message">Las opciones para desarrolladores contienen ajustes avanzados que puden afectar a la estabilidad y al rendimiento de la app.\n\nSolo activar si entiendes los riesgos.</string>
