@@ -103,7 +103,9 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Kijelölve, %1$d / %2$d. pozíció</string>
     <string name="dashboard_edit_a11y_undo">Visszavonás</string>
     <string name="dashboard_edit_remove">Eltávolítás</string>
+    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
     <string name="dashboard_edit_reset_tiles">Csempék visszaállítása</string>
+    <string name="dashboard_edit_reset_title">Default layout</string>
     <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
     <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
     <string name="dashboard_edit_title">Irányítópult szerkesztése</string>
@@ -495,6 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
+    <string name="settings_appearance_colors_category">Colors</string>
+    <string name="settings_appearance_style_category">Style</string>
     <string name="settings_appearance_dark_mode_headline">Sötét mód</string>
     <string name="settings_appearance_dark_mode_off">Ki</string>
     <string name="settings_appearance_dark_mode_on">Be</string>
@@ -503,8 +507,13 @@
     <string name="settings_appearance_dynamic_colors_description">A rendszer által biztosított színek használata</string>
     <string name="settings_appearance_pure_black_headline">Tiszta fekete használata sötét módban</string>
     <string name="settings_appearance_pure_black_description">A sötét mód hátterének lecserélése tiszta feketére</string>
+    <string name="settings_appearance_blur_headline">Use blur</string>
+    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
+    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
     <string name="settings_appearance_system_fonts_headline">Rendszerbetűtípusok használata</string>
     <string name="settings_appearance_system_fonts_description">Az eszköz által biztosított betűtípusok használata</string>
+    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
+    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Adatmegosztás</string>
