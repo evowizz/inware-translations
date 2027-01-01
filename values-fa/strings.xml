@@ -103,7 +103,9 @@
     <string name="dashboard_edit_a11y_tile_position_selected">Selected, position %1$d of %2$d</string>
     <string name="dashboard_edit_a11y_undo">Undo</string>
     <string name="dashboard_edit_remove">Remove</string>
+    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
     <string name="dashboard_edit_reset_tiles">Reset tiles</string>
+    <string name="dashboard_edit_reset_title">Default layout</string>
     <string name="dashboard_edit_summary">Tap a tile to select it, drag to reorder</string>
     <string name="dashboard_edit_summary_keyboard">Select a tile, then press Ctrl + arrow keys to move it</string>
     <string name="dashboard_edit_title">Edit dashboard</string>
@@ -495,6 +497,8 @@
     <string name="settings_general_temperature_kelvin">Kelvin</string>
 
     <!-- Appearance Settings -->
+    <string name="settings_appearance_colors_category">Colors</string>
+    <string name="settings_appearance_style_category">Style</string>
     <string name="settings_appearance_dark_mode_headline">حالت تاریک</string>
     <string name="settings_appearance_dark_mode_off">خاموش</string>
     <string name="settings_appearance_dark_mode_on">روشن</string>
@@ -503,8 +507,13 @@
     <string name="settings_appearance_dynamic_colors_description">از رنگ های ارائه شده توسط سیستم استفاده کنید</string>
     <string name="settings_appearance_pure_black_headline">Use pure black in dark mode</string>
     <string name="settings_appearance_pure_black_description">Replace the dark mode background with pure black</string>
+    <string name="settings_appearance_blur_headline">Use blur</string>
+    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
+    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
     <string name="settings_appearance_system_fonts_headline">Use system fonts</string>
     <string name="settings_appearance_system_fonts_description">Use fonts provided by your device</string>
+    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
+    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">Data sharing</string>
