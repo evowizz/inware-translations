@@ -102,9 +102,9 @@
     <string name="dashboard_edit_a11y_tile_position_selected">已選取，第 %1$d 個位置，共 %2$d 個</string>
     <string name="dashboard_edit_a11y_undo">復原</string>
     <string name="dashboard_edit_remove">移除</string>
-    <string name="dashboard_edit_reset_summary">Restore the original tiles and order</string>
+    <string name="dashboard_edit_reset_summary">還原原本的圖塊與順序</string>
     <string name="dashboard_edit_reset_tiles">重設圖塊</string>
-    <string name="dashboard_edit_reset_title">Default layout</string>
+    <string name="dashboard_edit_reset_title">預設版面配置</string>
     <string name="dashboard_edit_summary">輕觸圖塊即可選取，拖曳可重新排序</string>
     <string name="dashboard_edit_summary_keyboard">選取圖塊後，按 Ctrl + 方向鍵即可移動</string>
     <string name="dashboard_edit_title">編輯儀表板</string>
@@ -469,7 +469,7 @@
     <string name="settings_general_entry_headline">一般</string>
     <string name="settings_general_entry_description">安全性、剪貼簿、觸覺回饋與單位</string>
     <string name="settings_appearance_entry_headline">外觀</string>
-    <string name="settings_appearance_entry_description">深色模式與配色</string>
+    <string name="settings_appearance_entry_description">配色、樣式與效果</string>
     <string name="settings_data_privacy_entry_headline">資料與隱私權</string>
     <string name="settings_data_privacy_entry_description">選擇性資料分享與資料控制</string>
     <string name="settings_shizuku_entry_headline">Shizuku</string>
@@ -496,8 +496,8 @@
     <string name="settings_general_temperature_kelvin">克氏</string>
 
     <!-- Appearance Settings -->
-    <string name="settings_appearance_colors_category">Colors</string>
-    <string name="settings_appearance_style_category">Style</string>
+    <string name="settings_appearance_colors_category">配色</string>
+    <string name="settings_appearance_style_category">樣式</string>
     <string name="settings_appearance_dark_mode_headline">深色模式</string>
     <string name="settings_appearance_dark_mode_off">關閉</string>
     <string name="settings_appearance_dark_mode_on">開啟</string>
@@ -506,13 +506,13 @@
     <string name="settings_appearance_dynamic_colors_description">使用系統提供的配色</string>
     <string name="settings_appearance_pure_black_headline">深色模式時使用純黑</string>
     <string name="settings_appearance_pure_black_description">將深色模式背景替換為純黑</string>
-    <string name="settings_appearance_blur_headline">Use blur</string>
-    <string name="settings_appearance_blur_description">Blur what shows behind bars and panels</string>
-    <string name="settings_appearance_blur_unavailable">Turned off by the system</string>
+    <string name="settings_appearance_blur_headline">使用模糊效果</string>
+    <string name="settings_appearance_blur_description">模糊處理功能列與面板後方的內容</string>
+    <string name="settings_appearance_blur_unavailable">已由系統關閉</string>
     <string name="settings_appearance_system_fonts_headline">使用系統字型</string>
     <string name="settings_appearance_system_fonts_description">使用裝置提供的字型</string>
-    <string name="settings_appearance_seasonal_effects_headline">Show seasonal effects</string>
-    <string name="settings_appearance_seasonal_effects_description">Show effects like snow during holidays</string>
+    <string name="settings_appearance_seasonal_effects_headline">顯示季節性效果</string>
+    <string name="settings_appearance_seasonal_effects_description">在節慶期間顯示飄雪等效果</string>
 
     <!-- Data and Privacy Settings -->
     <string name="settings_data_privacy_optional_data_category">資料分享</string>
